@@ -31,23 +31,18 @@ parama:
   option: value
 ```
 ----------------
-## Configuración adicional de X-Sendfile:
 
-En /var/canvas/config/environments/production-local.rb adecuar las siguientes lineas
 
-```ruby
+## Configuración adicional de Apache2 para adecuar Passenger
 
-config.action_dispatch.x_sendfile_header = 'X-Sendfile'
+En /etc/apache2/mods-available/passenger.conf adecuar las siguientes lineas
 
-```
+```apache
 
-## Configuración adicional de Apache2 para la instalación de SSL
-
-Instalación de los certificados SSL Let´s Encrypt
-
-```ruby
-
-sudo certbot --apache -d lms.paisdelconocimiento.org
+PassengerDefaultUser canvas
+PassengerStartTimeout 180
+PassengerPreloadBundler On
+#PassengerFriendlyErrorPages On habilitar para debug
 
 ```
 
@@ -111,6 +106,15 @@ CIPHER_PASSWORD=$(openssl rand -hex 16)
 sed -i "s/^\(NODE_ENV=\).*/\1production/; s/^\(ECOSYSTEM_SECRET=\).*/\1$ECOSYSTEM_SECRET/; s/^\(ECOSYSTEM_KEY=\).*/\1$ECOSYSTEM_KEY/; s/^\(CIPHER_PASSWORD=\).*/\1$CIPHER_PASSWORD/" .env
 ```
 
+## Configuración adicional de X-Sendfile:
+
+En /var/canvas/config/environments/production-local.rb adecuar las siguientes lineas
+
+```ruby
+
+config.action_dispatch.x_sendfile_header = 'X-Sendfile'
+
+```
 
 ## Arrancar Canvas LMS al inicio
 
