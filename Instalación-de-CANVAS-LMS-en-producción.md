@@ -111,7 +111,7 @@ Renovación cada 90 días de los certificados SSL
 En /etc/apache2/mods-available/passenger.conf adecuar las siguientes lineas
 
 
-```python
+```ruby
 
 sudo apt install libapache2-mod-passenger libapache2-mod-xsendfile
 sudo a2enmod proxy_http rewrite passenger ssl
