@@ -39,7 +39,7 @@ parama:
 
 ## Configuración de variable de entorno para canvas
 
-```javascript
+```ruby
 cd /var/canvas/
 cp .env.example .env
 ECOSYSTEM_SECRET=$(openssl rand -hex 32)
@@ -51,7 +51,7 @@ sed -i "s/^\(NODE_ENV=\).*/\1production/; s/^\(ECOSYSTEM_SECRET=\).*/\1$ECOSYSTE
 
 ## Arrancar Canvas LMS al inicio
 
-```yaml
+```ruby
 sudo ln -s /var/canvas/script/canvas_init /etc/init.d/canvas_init
 sudo update-rc.d canvas_init defaults
 sudo /etc/init.d/canvas_init start
