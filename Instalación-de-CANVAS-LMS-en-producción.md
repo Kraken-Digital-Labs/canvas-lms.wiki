@@ -32,11 +32,21 @@ parama:
 ```
 ----------------
 
+## Renovación en crontab -e:
+
+Renovación cada 90 días de los certificados SSL
+
+```ruby
+
+0 0 * * * /usr/bin/certbot renew --quiet
+
+```
+
 ## Configuración de Canvas RCE API:
 
 Instalación de Canvas RCE API
 
-```yaml
+```ruby
 cd /var/canvas
 git clone https://github.com/instructure/canvas-rce-api.git
 cd canvas-rce-api
