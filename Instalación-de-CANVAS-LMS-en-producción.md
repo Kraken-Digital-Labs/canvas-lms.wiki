@@ -45,14 +45,11 @@ codigo
 ```
 _________________
 
-XXXX
 
 ******************
 
 
-
 XXX
-
 
 
 ******************
@@ -99,6 +96,25 @@ source ~/.bashrc
 nvm install v16.16.0
 nvm use v16.16.0
 nvm alias default v16.16.0
+
+```
+
+## Configurar Ruby utilizando RVM
+
+Realizar la instalación de Ruby 3.1.0 necesaria para CANVAS LMS
+
+```ruby
+
+gpg --keyserver keyserver.ubuntu.com --recv-keys 409B6B1796C275462A1703113804BB82D39DC0E3 7D2BAF1CF37B13E2069D6956105BD0E739499BDB
+curl -sSL https://get.rvm.io | bash -s
+mkdir ~/.rvm
+echo '[[ -s "$HOME/.rvm/scripts/rvm" ]] && source "$HOME/.rvm/scripts/rvm"' >> ~/.bash_profile
+echo 'export PATH="$PATH:$HOME/.rvm/bin"' >> ~/.bashrc
+source ~/.bashrc
+rvm autolibs disable
+rvm install 3.1.0
+rvm use 3.1.0 --default
+gem install rails -v 3.1.0
 
 ```
 
