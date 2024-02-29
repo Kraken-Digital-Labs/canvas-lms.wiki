@@ -32,9 +32,31 @@ parama:
 ```
 ----------------
 
+## Configuración de Canvas RCE API:
 
+Instalación de Canvas RCE API
 
+```yaml
+cd /var/canvas
+git clone https://github.com/instructure/canvas-rce-api.git
+cd canvas-rce-api
+npm install --production
+npm audit fix
 
+```
+
+## Configuraciones adicionales para Canvas Data Secrets:
+
+Cambiar /var/canvas/config/vault_contents.yml:
+
+```yaml
+'app-canvas/data/secrets':
+  data:
+    canvas_security:
+      encryption_secret: "YOUR_ECOSYSTEM_KEY"
+      signing_secret: "YOUR_ECOSYSTEM_SECRET"
+
+```
 
 
 ## Configuración de variable de entorno para canvas
