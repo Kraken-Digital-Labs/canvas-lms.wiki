@@ -39,7 +39,7 @@ parama:
 
 ## Configuración de variable de entorno para canvas
 
-```yaml
+```javascript
 cd /var/canvas/
 cp .env.example .env
 ECOSYSTEM_SECRET=$(openssl rand -hex 32)
