@@ -45,11 +45,13 @@ codigo
 ```
 _________________
 
-
+XXXXXX
 ******************
 
 
 XXXX
+
+
 
 ******************
 ##  Configurar el sistema
@@ -70,7 +72,7 @@ sudo apt-get upgrade
 
 ```ruby
 
-sudo apt install build-essential software-properties-common git curl wget make g++ dirmngr gnupg apt-transport-https ca-certificates certbot python3-certbot-apache screen gnupg2 openssl dnsmasq
+sudo apt install build-essential software-properties-common git git-core curl wget make g++ dirmngr gnupg apt-transport-https ca-certificates certbot python3-certbot-apache screen gnupg2 openssl dnsmasq
 
 ```
 
@@ -237,6 +239,31 @@ ProxyPass /api/session http://localhost:3001/api/session
 ProxyPassReverse /api/session http://localhost:3001/api/session
 
 ```
+
+## Configurar envio por SMTP
+
+Configurar el envio de correo en Canvas LMS 
+modificar el siguiente archivo /var/canvas/config/outgoing_mail.yml
+
+```yaml
+
+enable_starttls_auto: false
+ssl: true
+
+production:
+address: smtp.gmail.com # Your SMTP server address
+port: "465" # Port 465 for SSL
+enable_starttls_auto: false # Disable TLS
+ssl: true # Enable SSL
+user_name: "{Your_SMTP_OR_GMAIL_USERNAME}"
+password: "{Your_SMTP_OR_GMAIL_PASSWORD}"
+authentication: cram_md5 # secure authentication
+domain: smtp.gmail.com # Your SMTP server address
+outgoing_address: "{YOUR_EMAIL}"
+default_name: "{YOUR_FROM_NAME_ON_EMAILS}"
+
+```
+
 
 ## Configuración de Canvas RCE API:
 
