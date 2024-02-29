@@ -84,7 +84,8 @@ sudo wget -qO- http://www.webmin.com/jcameron-key.asc | sudo apt-key add -
 sudo add-apt-repository "deb https://download.webmin.com/download/repository sarge contrib"
 sudo apt update
 sudo apt install -y webmin
-sudo /usr/share/webmin/changepass.pl /etc/webmin/htusers <username>
+sudo /usr/share/webmin/changepass.pl /etc/webmin/htusers <usuario>
+sudo systemctl restart webmin
 
 ```
 
@@ -311,6 +312,7 @@ correr en la consola
 sudo ufw allow 80/tcp
 sudo ufw allow 443/tcp
 sudo ufw allow 3001/tcp
+sudo ufw allow 10000/tcp
 sudo ufw allow 5432/tcp
 sudo ufw allow ssh
 sudo ufw enable
