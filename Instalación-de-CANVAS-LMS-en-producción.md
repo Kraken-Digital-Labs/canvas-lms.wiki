@@ -37,7 +37,7 @@ parama:
 
 En /etc/apache2/mods-available/passenger.conf adecuar las siguientes lineas
 
-```apache
+```python
 
 PassengerDefaultUser canvas
 PassengerStartTimeout 180
