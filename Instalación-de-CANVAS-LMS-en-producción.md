@@ -49,7 +49,9 @@ _________________
 ******************
 
 
-XXX
+XXXX
+
+
 
 
 ******************
@@ -117,6 +119,19 @@ rvm use 3.1.0 --default
 gem install rails -v 3.1.0
 
 ```
+
+## Configurar Bundler utilizando GEM
+
+Instación de bundler -v 2.4.19 para Canvas LMS
+
+```ruby
+
+sudo gem install bundler -v 2.4.19
+#En caso de problema de dependecias correr
+sudo gem update --system
+
+```
+
 
 
 ## Arrancar Canvas LMS al inicio
