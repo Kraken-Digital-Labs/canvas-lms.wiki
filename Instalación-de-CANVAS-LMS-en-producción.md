@@ -31,15 +31,13 @@ parama:
   option: value
 ```
 ----------------
-## Configuración de ProxyPass
+## Configuración adicional de X-Sendfile:
 
-En /etc/apache2/sites-available/canvas.conf adecuar las siguientes lineas
+En /var/canvas/config/environments/production-local.rb adecuar las siguientes lineas
 
+```ruby
 
-```apache
-
-ProxyPass /api/session http://localhost:3001/api/session
-ProxyPassReverse /api/session http://localhost:3001/api/session
+config.action_dispatch.x_sendfile_header = 'X-Sendfile'
 
 ```
 
@@ -60,6 +58,18 @@ Renovación cada 90 días de los certificados SSL
 ```ruby
 
 0 0 * * * /usr/bin/certbot renew --quiet
+
+```
+
+## Configuración de ProxyPass
+
+En /etc/apache2/sites-available/canvas.conf adecuar las siguientes lineas
+
+
+```apache
+
+ProxyPass /api/session http://localhost:3001/api/session
+ProxyPassReverse /api/session http://localhost:3001/api/session
 
 ```
 
