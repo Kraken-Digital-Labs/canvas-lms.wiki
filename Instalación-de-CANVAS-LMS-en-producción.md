@@ -113,17 +113,32 @@ sudo systemctl enable postgresql
 
 ## Configurar Node.js utilizando NVM
 
-Codigo para instalar Node.js v16.16.0 correctamente para Canvas LMS
+Codigo para instalar NVM correctamente para Canvas LMS
 
 ```ruby
 
 curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.39.7/install.sh | bash
 source ~/.bashrc
+export NVM_DIR="$([ -z "${XDG_CONFIG_HOME-}" ] && printf %s "${HOME}/.nvm" || printf %s "${XDG_CONFIG_HOME}/nvm")"
+[ -s "$NVM_DIR/nvm.sh" ] && \. "$NVM_DIR/nvm.sh" # This loads nvm
+[ -s "$NVM_DIR/bash_completion" ] && \. "$NVM_DIR/bash_completion" # This loads nvm bash_completion
+source ~/.bashrc
+echo $NVM_DIR
+
+```
+
+## Instalar Node.js utilizando NVM
+
+Codigo para instalar Node.js v16.16.0 correctamente para Canvas LMS
+
+```ruby
+
 nvm install v16.16.0
 nvm use v16.16.0
 nvm alias default v16.16.0
 
 ```
+
 
 ## Configurar Ruby utilizando RVM
 
