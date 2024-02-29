@@ -52,6 +52,16 @@ _________________
 XXXX
 
 ******************
+##  Configurar el sistema
+
+ Configurar el sistema con las siguientes Aplicaciones y lenguajes:
+
+```ruby
+
+sudo apt-get update
+sudo apt-get upgrade
+
+```
 
 
 ##  Configurar el sistema
@@ -71,9 +81,10 @@ Instalación del sistema Webmin para el monitoreo del servidor
 ```ruby
 
 sudo wget -qO- http://www.webmin.com/jcameron-key.asc | sudo apt-key add -
-sudo add-apt-repository "deb [arch=amd64] http://download.webmin.com/download/repository sarge contrib"
+sudo add-apt-repository "deb https://download.webmin.com/download/repository sarge contrib"
 sudo apt update
 sudo apt install -y webmin
+sudo /usr/share/webmin/changepass.pl /etc/webmin/htusers <username>
 
 ```
 
