@@ -31,6 +31,27 @@ parama:
   option: value
 ```
 ----------------
+## Configuración de ProxyPass
+
+En /etc/apache2/sites-available/canvas.conf adecuar las siguientes lineas
+
+
+```apache
+
+ProxyPass /api/session http://localhost:3001/api/session
+ProxyPassReverse /api/session http://localhost:3001/api/session
+
+```
+
+## Configuración adicional de Apache2 para la instalación de SSL
+
+Instalación de los certificados SSL Let´s Encrypt
+
+```ruby
+
+sudo certbot --apache -d lms.paisdelconocimiento.org
+
+```
 
 ## Renovación en crontab -e:
 
