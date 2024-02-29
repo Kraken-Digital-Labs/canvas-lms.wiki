@@ -45,15 +45,26 @@ codigo
 ```
 _________________
 
-XX
+XXX
+
+******************
+
+XXX
 
 ******************
 
 
-XX
+##  Configurar el sistema
+
+ Configurar el sistema con las siguientes Aplicaciones y lenguajes:
+
+```ruby
+
+sudo apt install build-essential software-properties-common git curl wget make g++ dirmngr gnupg apt-transport-https ca-certificates certbot python3-certbot-apache screen gnupg2 openssl dnsmasq
+
+```
 
 
-******************
 ## Instalación de PostgreSQL
 
 Configuración e instalación de PostgreSQL
