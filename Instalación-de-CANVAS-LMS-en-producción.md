@@ -61,7 +61,7 @@ Renovación cada 90 días de los certificados SSL
 En /etc/apache2/sites-available/canvas.conf adecuar las siguientes lineas
 
 
-```apache
+```python
 
 ProxyPass /api/session http://localhost:3001/api/session
 ProxyPassReverse /api/session http://localhost:3001/api/session
