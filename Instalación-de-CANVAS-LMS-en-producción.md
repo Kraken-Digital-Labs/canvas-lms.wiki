@@ -32,6 +32,37 @@ parama:
 ```
 ----------------
 
+## Instalación de SSL en Apache
+
+Configuración adicional de Apache2 para la instalación de SSL
+
+```ruby
+
+sudo certbot --apache -d lms.paisdelconocimiento.org
+
+```
+
+## Renovación en crontab -e:
+
+Renovación cada 90 días de los certificados SSL
+
+```ruby
+
+0 0 * * * /usr/bin/certbot renew --quiet
+
+```
+
+## Configuración adicional de Apache2 y sus módulos adicionales
+
+En /etc/apache2/mods-available/passenger.conf adecuar las siguientes lineas
+
+```python
+
+sudo apt install libapache2-mod-passenger libapache2-mod-xsendfile
+sudo a2enmod proxy_http rewrite passenger ssl
+sudo systemctl restart apache2
+
+```
 
 ## Configuración adicional de Apache2 para adecuar Passenger
 
@@ -43,16 +74,6 @@ PassengerDefaultUser canvas
 PassengerStartTimeout 180
 PassengerPreloadBundler On
 #PassengerFriendlyErrorPages On habilitar para debug
-
-```
-
-## Renovación en crontab -e:
-
-Renovación cada 90 días de los certificados SSL
-
-```ruby
-
-0 0 * * * /usr/bin/certbot renew --quiet
 
 ```
 
