@@ -51,9 +51,6 @@ _________________
 
 XXXX
 
-
-
-
 ******************
 
 
@@ -64,6 +61,19 @@ XXXX
 ```ruby
 
 sudo apt install build-essential software-properties-common git curl wget make g++ dirmngr gnupg apt-transport-https ca-certificates certbot python3-certbot-apache screen gnupg2 openssl dnsmasq
+
+```
+
+## Instalar Webmin
+
+Instalación del sistema Webmin para el monitoreo del servidor
+
+```ruby
+
+sudo wget -qO- http://www.webmin.com/jcameron-key.asc | sudo apt-key add -
+sudo add-apt-repository "deb [arch=amd64] http://download.webmin.com/download/repository sarge contrib"
+sudo apt update
+sudo apt install -y webmin
 
 ```
 
