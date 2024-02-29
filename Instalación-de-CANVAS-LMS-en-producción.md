@@ -32,6 +32,37 @@ parama:
 ```
 ----------------
 
+## Instalación de PostgreSQL
+
+Configuración e instalación de PostgreSQL
+
+```python
+
+sudo sh -c 'echo "deb http://apt.postgresql.org/pub/repos/apt $(lsb_release -cs)-pgdg main" > /etc/apt/sources.list.d/pgdg.list'
+curl -fsSL https://www.postgresql.org/media/keys/ACCC4CF8.asc | sudo gpg --dearmor -o /etc/apt/trusted.gpg.d/postgresql.gpg
+sudo apt update
+sudo apt install postgresql-16
+sudo sed -i "s/#listen_addresses = 'localhost'/listen_addresses = '*'/g" /etc/postgresql/16/main/postgresql.conf
+sudo sed -i '/^host/s/ident/md5/' /etc/postgresql/16/main/pg_hba.conf
+sudo sed -i '/^local/s/peer/trust/' /etc/postgresql/16/main/pg_hba.conf
+echo "host all all 0.0.0.0/0 md5" | sudo tee -a /etc/postgresql/16/main/pg_hba.conf
+sudo systemctl start postgresql
+sudo systemctl enable postgresql
+
+```
+
+
+## Arrancar Canvas LMS al inicio
+
+Configuración para arranque al inicio de Canvas LMS
+
+```ruby
+sudo ln -s /var/canvas/script/canvas_init /etc/init.d/canvas_init
+sudo update-rc.d canvas_init defaults
+sudo /etc/init.d/canvas_init start
+```
+
+
 ## Instalación de SSL en Apache
 
 Configuración adicional de Apache2 para la instalación de SSL
@@ -52,9 +83,11 @@ Renovación cada 90 días de los certificados SSL
 
 ```
 
+
 ## Configuración adicional de Apache2 y sus módulos adicionales
 
 En /etc/apache2/mods-available/passenger.conf adecuar las siguientes lineas
+
 
 ```python
 
@@ -135,12 +168,4 @@ En /var/canvas/config/environments/production-local.rb adecuar las siguientes li
 
 config.action_dispatch.x_sendfile_header = 'X-Sendfile'
 
-```
-
-## Arrancar Canvas LMS al inicio
-
-```ruby
-sudo ln -s /var/canvas/script/canvas_init /etc/init.d/canvas_init
-sudo update-rc.d canvas_init defaults
-sudo /etc/init.d/canvas_init start
 ```
