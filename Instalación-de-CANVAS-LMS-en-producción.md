@@ -236,3 +236,18 @@ sudo ufw enable
 sudo ufw reload
 
 ```
+
+## Configuraciones de seguridad:
+
+correr en la consola
+
+```ruby
+
+cd /var/canvas
+current_user=$(whoami)
+sudo chown -R "$current_user":"$current_user" .
+sudo find config/ -type f -exec chmod 400 {} +
+
+```
+
+
