@@ -32,6 +32,28 @@ parama:
 ```
 ----------------
 
+
+_________________
+## texto
+
+texto
+
+```ruby
+
+codigo
+
+```
+_________________
+
+XX
+
+******************
+
+
+XX
+
+
+******************
 ## Instalación de PostgreSQL
 
 Configuración e instalación de PostgreSQL
@@ -167,5 +189,50 @@ En /var/canvas/config/environments/production-local.rb adecuar las siguientes li
 ```ruby
 
 config.action_dispatch.x_sendfile_header = 'X-Sendfile'
+
+```
+
+## Configuración adicional de REDIS configurar la cache store:
+
+En /var/canvas/config/cache_store.yml adicionar el siguinte codigo
+
+```yaml
+
+test:
+  cache_store: redis_cache_store
+development:
+  cache_store: redis_cache_store
+production:
+  cache_store: redis_cache_store
+
+```
+
+
+## Configuración adicional de REDIS configurar la cache store:
+
+En /var/canvas/config/redis.yml adicionar el siguinte codigo
+
+```yaml
+
+production:
+  url:
+    - redis://localhost
+
+```
+
+
+## Configurar el firewall::
+
+correr en la consola
+
+```ruby
+
+sudo ufw allow 80/tcp
+sudo ufw allow 443/tcp
+sudo ufw allow 3001/tcp
+sudo ufw allow 5432/tcp
+sudo ufw allow ssh
+sudo ufw enable
+sudo ufw reload
 
 ```
