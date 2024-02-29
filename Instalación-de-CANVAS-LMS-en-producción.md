@@ -45,11 +45,15 @@ codigo
 ```
 _________________
 
-XXX
+XXXX
 
 ******************
 
+
+
 XXX
+
+
 
 ******************
 
@@ -81,6 +85,20 @@ sudo sed -i '/^local/s/peer/trust/' /etc/postgresql/16/main/pg_hba.conf
 echo "host all all 0.0.0.0/0 md5" | sudo tee -a /etc/postgresql/16/main/pg_hba.conf
 sudo systemctl start postgresql
 sudo systemctl enable postgresql
+
+```
+
+## Configurar Node.js utilizando NVM
+
+Codigo para instalar Node.js v16.16.0 correctamente para Canvas LMS
+
+```ruby
+
+curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.39.7/install.sh | bash
+source ~/.bashrc
+nvm install v16.16.0
+nvm use v16.16.0
+nvm alias default v16.16.0
 
 ```
 
