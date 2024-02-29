@@ -1,220 +1,189 @@
 ## Contexto
 
-texto
+# Contexto
+
+contexto
 
     usuario@servidor:~$ sudo mkdir -p /var/canvas
 
 ```
-codigo
+Código
 ```
-texto
+tipo yaml ruby python bash javascript json
+```bash
+parama:
+  option: value
+parama:
+  option: value
+parama:
+  option: value
+```
 ----------------
 ## Contexto
 
-texto
+# Contexto
+
+contexto
 
     usuario@servidor:~$ sudo mkdir -p /var/canvas
 
 ```
-codigo
+Código
 ```
-texto
+tipo yaml ruby python bash javascript json
+```bash
+parama:
+  option: value
+parama:
+  option: value
+parama:
+  option: value
+```
 ----------------
 ## Contexto
 
-texto
+# Contexto
+
+contexto
 
     usuario@servidor:~$ sudo mkdir -p /var/canvas
 
 ```
-codigo
+Código
 ```
-texto
+tipo yaml ruby python bash javascript json
+```bash
+parama:
+  option: value
+parama:
+  option: value
+parama:
+  option: value
+```
 ----------------
 ## Contexto
 
-texto
+# Contexto
+
+contexto
 
     usuario@servidor:~$ sudo mkdir -p /var/canvas
 
 ```
-codigo
+Código
 ```
-texto
+tipo yaml ruby python bash javascript json
+```bash
+parama:
+  option: value
+parama:
+  option: value
+parama:
+  option: value
+```
 ----------------
 ## Contexto
 
-texto
+# Contexto
+
+contexto
 
     usuario@servidor:~$ sudo mkdir -p /var/canvas
 
 ```
-codigo
+Código
 ```
-texto
+tipo yaml ruby python bash javascript json
+```bash
+parama:
+  option: value
+parama:
+  option: value
+parama:
+  option: value
+```
 ----------------
 ## Contexto
 
-texto
+# Contexto
+
+contexto
 
     usuario@servidor:~$ sudo mkdir -p /var/canvas
 
 ```
-codigo
+Código
 ```
-texto
+tipo yaml ruby python bash javascript json
+```bash
+parama:
+  option: value
+parama:
+  option: value
+parama:
+  option: value
+```
 ----------------
 ## Contexto
 
-texto
+# Contexto
+
+contexto
 
     usuario@servidor:~$ sudo mkdir -p /var/canvas
 
 ```
-codigo
+Código
 ```
-texto
+tipo yaml ruby python bash javascript json
+```bash
+parama:
+  option: value
+parama:
+  option: value
+parama:
+  option: value
+```
 ----------------
 ## Contexto
 
-texto
+# Contexto
+
+contexto
 
     usuario@servidor:~$ sudo mkdir -p /var/canvas
 
 ```
-codigo
+Código
 ```
-texto
+tipo yaml ruby python bash javascript json
+```bash
+parama:
+  option: value
+parama:
+  option: value
+parama:
+  option: value
+```
 ----------------
 ## Contexto
 
-texto
+# Contexto
+
+contexto
 
     usuario@servidor:~$ sudo mkdir -p /var/canvas
 
 ```
-codigo
+Código
 ```
-texto
-----------------
-## Contexto
-
-texto
-
-    usuario@servidor:~$ sudo mkdir -p /var/canvas
-
+tipo yaml ruby python bash javascript json
+```bash
+parama:
+  option: value
+parama:
+  option: value
+parama:
+  option: value
 ```
-codigo
-```
-texto
-----------------
-## Contexto
-
-texto
-
-    usuario@servidor:~$ sudo mkdir -p /var/canvas
-
-```
-codigo
-```
-texto
-----------------
-## Contexto
-
-texto
-
-    usuario@servidor:~$ sudo mkdir -p /var/canvas
-
-```
-codigo
-```
-texto
-----------------
-## Contexto
-
-texto
-
-    usuario@servidor:~$ sudo mkdir -p /var/canvas
-
-```
-codigo
-```
-texto
-----------------
-## Contexto
-
-texto
-
-    usuario@servidor:~$ sudo mkdir -p /var/canvas
-
-```
-codigo
-```
-texto
-----------------
-## Contexto
-
-texto
-
-    usuario@servidor:~$ sudo mkdir -p /var/canvas
-
-```
-codigo
-```
-texto
-----------------
-## Contexto
-
-texto
-
-    usuario@servidor:~$ sudo mkdir -p /var/canvas
-
-```
-codigo
-```
-texto
-----------------
-## Contexto
-
-texto
-
-    usuario@servidor:~$ sudo mkdir -p /var/canvas
-
-```
-codigo
-```
-texto
-----------------
-## Contexto
-
-texto
-
-    usuario@servidor:~$ sudo mkdir -p /var/canvas
-
-```
-codigo
-```
-texto
-----------------
-## Contexto
-
-texto
-
-    usuario@servidor:~$ sudo mkdir -p /var/canvas
-
-```
-codigo
-```
-texto
-----------------
-## Contexto
-
-texto
-
-    usuario@servidor:~$ sudo mkdir -p /var/canvas
-
-```
-codigo
-```
-texto
 ----------------
