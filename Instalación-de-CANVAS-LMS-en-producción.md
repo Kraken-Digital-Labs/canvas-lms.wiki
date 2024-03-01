@@ -302,6 +302,22 @@ Renovación cada 90 días de los certificados SSL
 
 -------------------
 -------------------
+## Modulo de reescritura
+
+Edite el archivo /etc/apache2/apache2.conf y busque la siguiente sección para modificarla
+
+```ruby
+
+<Directory /var/www/>
+    Options Indexes FollowSymLinks
+    AllowOverride All #esta
+    Require all granted
+</Directory>
+
+```
+
+-------------------
+-------------------
 ## Instalación de Passenger
 
 Comandos necesarios para instalar y correr Passenger
@@ -497,9 +513,9 @@ ProxyPassReverse /api/session http://localhost:3001/api/session
 
 -------------------
 -------------------
-## Revisar Versiones
+## Revisar Versiones y Servidores
 
-Revisar que las versiones esten correctas para instalar correctamente para Canvas LMS
+Revisar que las versiones y  Servidores esten correctos para instalar correctamente para Canvas LMS
 
 ```ruby
 
@@ -514,7 +530,10 @@ npm –version
 nvm -v
 nvm ls
 nvm ls-remote
-
+redis-server -v
+sudo systemctl status redis
+apache -v
+sudo systemctl status apache
 ```
 [[ #lainstalacion ]]
 [[▬▬ι═══════ﺤ    -═══════ι▬▬]]
