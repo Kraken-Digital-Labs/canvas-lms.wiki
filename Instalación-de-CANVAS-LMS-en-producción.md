@@ -485,19 +485,21 @@ sudo find config/ -type f -exec chmod 400 {} +
 Sitios para integraciones en Canvas LMS e ingresar Tokens, Códigos, URLS o las application Access Key y las Secret Key
 
 Box - [Box](https://developers.box.com/view-api/)
-Base URL https://view-api.box.com/1
+[API Base URL ](https://view-api.box.com/1)
+`http://<your-canvas-domain>/plugins/canvadocs`
+
 Tinychat - [Integración Tinychat](http://tinychat.com/developer/dashboard/)
+`http://<your-canvas-domain>/plugins/tinychat`
 
 Twitter - [Integración Twitter](http://dev.twitter.com/apps/new)
+`http://<your-canvas-domain>/oauth_success?service=twitter`
+`http://<your-canvas-domain>/plugins/twitter`
 
 Unsplash - [Integración Unsplash](https://unsplash.com/developers)
+`http://<your-canvas-domain>/plugins/unsplash`
 
 ```ruby
 
-`http://<your-canvas-domain>/plugins/canvadocs`
-`http://<your-canvas-domain>/plugins/tinychat`
-`http://<your-canvas-domain>/oauth_success?service=twitter`
-`http://<your-canvas-domain>/plugins/twitter`
-`http://<your-canvas-domain>/plugins/unsplash`
+curl http://<your-canvas-domain>/plugins/
 
 ```
