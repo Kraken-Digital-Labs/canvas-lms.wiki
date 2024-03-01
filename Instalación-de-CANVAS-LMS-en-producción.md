@@ -482,13 +482,14 @@ sudo find config/ -type f -exec chmod 400 {} +
 
 ## Revisar integraciones
 
-correr en la consola
+Twitter - [Twitter](http://dev.twitter.com/apps/new)
+Unsplash - [Unsplash](https://unsplash.com/developers)
 
 ```ruby
-[Twitter](http://dev.twitter.com/apps/new)
+
 `http://<your-canvas-domain>/oauth_success?service=twitter`
 `http://<your-canvas-domain>/plugins/twitter`
-[Unsplash](https://unsplash.com/developers)
+
 `http://<your-canvas-domain>/plugins/unsplash`
 
 ```
