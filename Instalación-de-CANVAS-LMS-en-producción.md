@@ -496,7 +496,11 @@ Página de [Integraciones](https://github.com/instructure/canvas-lms/wiki/Canvas
 
 Sitios para integraciones en Canvas LMS e ingresar Tokens, Códigos, URLS o las application Access Key y las Secret Key
 
-Facebook [Integración FACEBOOK](https://www.facebook.com/events_manager2/partner_integrations)
+
+Zoom [Integración Zoom](https://support.zoom.com/hc/es/article?id=zm_kb&sysparm_article=KB0059624) | [Configurando LTI Pro 1.3 para Canvas LMS](https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0059611) | [APIs de Zoom](https://developers.zoom.us/docs/api/)
+`http://<your-canvas-domain>/plugins/zoom`
+
+Facebook [Integración Facebook](https://www.facebook.com/events_manager2/partner_integrations)
 `http://<your-canvas-domain>/plugins/facebook`
 
 Google Drive plugin [Integración Google](https://console.developers.google.com)
