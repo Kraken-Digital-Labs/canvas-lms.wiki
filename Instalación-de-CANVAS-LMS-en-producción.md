@@ -155,7 +155,6 @@ source ~/.bashrc
 unset GEM_HOME
 source ~/.rvm/scripts/rvm
 rvm autolibs disable
-rvm --version
 
 ```
 
@@ -168,7 +167,6 @@ Instalación de Ruby 3.1.0 para CANVAS LMS
 rvm install 3.1.0
 rvm use 3.1.0 --default
 gem install rails --version 3.1.0
-ruby -v
 
 ```
 
@@ -181,10 +179,25 @@ Instación de bundler -v 2.4.19 para Canvas LMS
 
 sudo gem install bundler -v 2.4.19
 sudo gem update --system
+cd /var/canvas
+bundle config set --local path vendor/bundle
+bundle install --without sqlite mysql
 #En caso de problema de dependecias correr
 sudo gem install bundler
 
 ```
+
+
+## Instalando librerias de apoyo en GEM
+
+Instación gemas para Canvas LMS
+
+```ruby
+
+install archive tempdir archive-tar-minitar
+
+```
+
 
 ## Instalar Yarn 
 
@@ -197,17 +210,6 @@ echo "deb [signed-by=/usr/share/keyrings/yarnkey.gpg] https://dl.yarnpkg.com/deb
 sudo apt update
 sudo apt install -y yarn=1.19.1-1
 
-```
-
-
-## Arrancar Canvas LMS al inicio
-
-Configuración para arranque al inicio de Canvas LMS
-
-```ruby
-sudo ln -s /var/canvas/script/canvas_init /etc/init.d/canvas_init
-sudo update-rc.d canvas_init defaults
-sudo /etc/init.d/canvas_init start
 ```
 
 
@@ -269,6 +271,38 @@ ProxyPass /api/session http://localhost:3001/api/session
 ProxyPassReverse /api/session http://localhost:3001/api/session
 
 ```
+
+## Revisar Versiones
+
+Revisar que las versiones esten correctas para instalar correctamente para Canvas LMS
+
+```ruby
+
+git --version
+ruby -v
+rvm -v
+bundler -v
+yarn -v
+passenger -v
+node -v
+npm –version
+nvm -v
+nvm ls
+nvm ls-remote
+
+```
+
+
+## Arrancar Canvas LMS al inicio
+
+Configuración para arranque al inicio de Canvas LMS
+
+```ruby
+sudo ln -s /var/canvas/script/canvas_init /etc/init.d/canvas_init
+sudo update-rc.d canvas_init defaults
+sudo /etc/init.d/canvas_init start
+```
+
 
 ## Configurar envio por SMTP
 
