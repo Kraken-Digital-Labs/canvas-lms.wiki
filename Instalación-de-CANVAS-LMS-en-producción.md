@@ -409,6 +409,18 @@ sudo update-rc.d canvas_init defaults
 sudo /etc/init.d/canvas_init start
 ```
 
+## Reiniciar para tomar cambios
+
+Reiniciar con el siguiente comando para reiniciar Canvas LMS y tomar todos los cambios
+
+```ruby
+
+sudo /etc/init.d/apache2 restart && sudo /etc/init.d/canvas_init restart
+
+```
+[[#lasconfiguraciones]]
+[[-------------------]]
+[[-------------------]]
 
 ## Configurar envio por SMTP
 
@@ -551,9 +563,8 @@ Reiniciar con el siguiente comando para reiniciar Canvas LMS y tomar todos los c
 sudo /etc/init.d/apache2 restart && sudo /etc/init.d/canvas_init restart
 
 ```
-[[#theend]]
-[[-------------------]]
-[[-------------------]]
+[[#lasconfiguraciones]]
+[[-------------------]]-------------------]]
 -------------------
 -------------------
 ## APIs & integraciones
