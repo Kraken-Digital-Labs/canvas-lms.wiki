@@ -490,9 +490,15 @@ sudo /etc/init.d/apache2 restart && sudo /etc/init.d/canvas_init restart
 ```
 [[Integraciones]]
 
+
+
 ## Revisar integraciones
 
 Página de [Integraciones](https://github.com/instructure/canvas-lms/wiki/Canvas-Integration)
+
+Página de [API de Canva LMS](https://canvas.instructure.com/doc/api/)
+
+Recursos de [API de Canva LMS](https://canvas.instructure.com/doc/api/all_resources.html)
 
 Sitios para integraciones en Canvas LMS e ingresar Tokens, Códigos, URLS o las application Access Key y las Secret Key
 
