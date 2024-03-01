@@ -367,11 +367,17 @@ git checkout prod
 
 ## Directorio de instalación de Canvas LMS
 
-Una vez que tenga una copia de canvas descargada en su sistema debe asegurarse que quede en :
+Una vez que tenga una copia de canvas descargada en su sistema debe asegurarse que quede en:
 
 ```ruby
 
-/var/canvas
+sudo mkdir -p /var/canvas
+sudo chown -R $USER /var/canvas
+cd canvas
+ls
+cp -av . /var/canvas
+cd /var/canvas
+ls
 
 ```
 
