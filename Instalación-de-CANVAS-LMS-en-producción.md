@@ -492,13 +492,18 @@ sudo /etc/init.d/apache2 restart && sudo /etc/init.d/canvas_init restart
 
 ## Revisar integraciones
 
+Página de [Integraciones](https://github.com/instructure/canvas-lms/wiki/Canvas-Integration)
+
 Sitios para integraciones en Canvas LMS e ingresar Tokens, Códigos, URLS o las application Access Key y las Secret Key
+
+Facebook [Integración FACEBOOK](https://www.facebook.com/events_manager2/partner_integrations)
+`http://<your-canvas-domain>/plugins/facebook`
 
 Google Drive plugin [Integración Google](https://console.developers.google.com)
 `https://<your-canvas-domain>/oauth_success?service=google_drive`
 `https://<your-canvas-domain/plugins/google_drive`
 
-Kaltura [Integracón Kaltura](https://developer.kaltura.com/) | [Subir video](https://knowledge.kaltura.com/help/uploading-and-ingestion?locale=es) | [Kaltura v3 Custom Descarga](https://s3.amazonaws.com/instructure-kaltura/kalturaCE_v3.0.0-instructure.tar.gz)
+Kaltura [Integración Kaltura](https://developer.kaltura.com/) | [Subir video](https://knowledge.kaltura.com/help/uploading-and-ingestion?locale=es) | [Kaltura v3 Custom Descarga](https://s3.amazonaws.com/instructure-kaltura/kalturaCE_v3.0.0-instructure.tar.gz)
 `http://<your-canvas-domain>/plugins/kaltura`
 
 Linkedin [Integración LinkedIn](https://www.linkedin.com/secure/developer) 
@@ -522,4 +527,15 @@ Unsplash - [Integración Unsplash](https://unsplash.com/developers)
 
 curl http://<your-canvas-domain>/plugins/
 
+```
+
+
+## Adecuar politicas para integraciones externas
+
+
+```ruby
+<cross-domain-policy>
+<site-control permitted-cross-domain-policies="master-only"/>
+<allow-access-from domain="yourdomain"/>
+</cross-domain-policy>
 ```
