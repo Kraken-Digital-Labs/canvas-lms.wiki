@@ -636,12 +636,15 @@ Kaltura
 [URL](https://www.eduappcenter.com/apps/278?filter_text=video)
 |
 [XML](https://canvas-config.kaf.kaltura.com/canvas/config/createxml?format=xml&menuItemLabel=Media+Gallery)
+|
+[CONF](https://knowledge.kaltura.com/help/kaltura-video-app-for-canvas-deployment-guide-lti-13)
+
 
 Studio Web 
 [URL](https://www.eduappcenter.com/apps/253?filter_text=prog)
 |
 [XML](https://www.eduappcenter.com/configurations/atbrzhbfcfpo81db.xml)
-https://knowledge.kaltura.com/help/kaltura-video-app-for-canvas-deployment-guide-lti-13
+
 
 MyEducator 
 [URL](https://www.eduappcenter.com/apps/1199?filter_text=apps)
