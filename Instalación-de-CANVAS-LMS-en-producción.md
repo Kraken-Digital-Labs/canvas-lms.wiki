@@ -501,6 +501,41 @@ default_name: "{YOUR_FROM_NAME_ON_EMAILS}"
 
 -------------------
 -------------------
+## Configuración de URL
+
+En muchos correos electrónicos de notificación y otros eventos que no se desencadenan por una solicitud web, Canvas necesita saber la URL desde la que es visible. Por ahora, todos estos se construyen en base a un nombre de dominio.
+
+```ruby
+
+cp config/domain.yml.example config/domain.yml
+
+```
+
+Luego en el archivo configurar y modificar el siguiente archivo /var/canvas/config/domain.yml
+
+```ruby
+
+test:
+  domain: localhost
+
+development:
+  domain: "localhost:3000"
+  # If you want to set up SSL and a separate files domain, use the following and set up puma-dev from github.com/puma/puma-dev
+  # domain: "canvas-lms.test" # for puma-dev
+  # files_domain: "canvas-lms.files" # for puma-dev
+  # ssl: true
+
+production:
+  domain: "lms.paisdelconocimiento.org"
+  # whether this instance of canvas is served over ssl (https) or not
+  # defaults to true for production, false for test/development
+  ssl: true
+  # files_domain: "canvasfiles.example.com"
+
+```
+
+-------------------
+-------------------
 ## Arrancar Canvas LMS al inicio
 
 Configuración para arranque al inicio de Canvas LMS
