@@ -427,8 +427,9 @@ Y finalmente, si creó esto como su propio archivo dentro de _/etc/apache2/sites
 
 ```
 sudo a2ensite canvas
+sudo apache2ctl configtest
+sudo systemctl restart apache2
 ```
-
 
 -------------------
 -------------------
