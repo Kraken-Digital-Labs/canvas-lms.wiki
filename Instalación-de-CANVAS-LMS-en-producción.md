@@ -494,8 +494,10 @@ sudo /etc/init.d/apache2 restart && sudo /etc/init.d/canvas_init restart
 
 Sitios para integraciones en Canvas LMS e ingresar Tokens, Códigos, URLS o las application Access Key y las Secret Key
 
+[[Configuraciones de Kaltura de Instructure]]
 
-[[Configuraciones de Kaltura de Instructure]]. Kaltura v3 Custom [Descarga](https://s3.amazonaws.com/instructure-kaltura/kalturaCE_v3.0.0-instructure.tar.gz).
+[Sitio de desarrollo de Kaltura.com](https://developer.kaltura.com/) | [Subir video](https://knowledge.kaltura.com/help/uploading-and-ingestion?locale=es) | [Kaltura v3 Custom Descarga](https://s3.amazonaws.com/instructure-kaltura/kalturaCE_v3.0.0-instructure.tar.gz)
+
 
 Linkedin [Integración LinkedIn](https://www.linkedin.com/secure/developer) 
 `http://<your-canvas-domain>/plugins/linked_in`
