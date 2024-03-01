@@ -431,12 +431,37 @@ cp config/dynamic_settings.yml.example config/dynamic_settings.yml
 
 Asegúrese de reemplazar desarrollo con producción en la parte superior del archivo ingresando en el archivo dynamic_settings.yml
 
-```ruby
+```yaml
 
 production:
 # tree 
 
 ```
+-------------------
+-------------------
+## Configuración de base de datos
+
+Configuración para arranque al inicio de Canvas LMS
+
+```ruby
+
+cd /var/canvas
+cp config/database.yml.example config/database.yml
+
+```
+modifique el campo de contraseña para la entrada de la base de datos de producción como se muestra a continuación en database.yml
+
+```yaml
+
+production:
+  adapter: postgresql
+  database: canvas_production
+  host: localhost
+  username: canvas
+  password: <secure_password_here>
+
+```
+
 -------------------
 -------------------
 ## Arrancar Canvas LMS al inicio
@@ -1001,7 +1026,8 @@ parama:
 
 ----------------
 
-
+ס₪₪₪₪§|(Ξ≥≤≥≤≥≤ΞΞΞΞΞΞΞΞΞΞ>
+https://1lineart.kulaone.com/#/
 _________________
 ## texto
 
