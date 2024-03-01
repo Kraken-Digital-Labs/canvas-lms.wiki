@@ -482,14 +482,19 @@ sudo find config/ -type f -exec chmod 400 {} +
 
 ## Revisar integraciones
 
-Tinychat - [Tinychat](http://tinychat.com/developer/dashboard/)
+Sitios para integraciones en Canvas LMS e ingresar Tokens, Códigos, URLS o las application Access Key y las Secret Key
 
-Twitter - [Twitter](http://dev.twitter.com/apps/new)
+Box - [Box](https://developers.box.com/view-api/)
+Base URL https://view-api.box.com/1
+Tinychat - [Integración Tinychat](http://tinychat.com/developer/dashboard/)
 
-Unsplash - [Unsplash](https://unsplash.com/developers)
+Twitter - [Integración Twitter](http://dev.twitter.com/apps/new)
+
+Unsplash - [Integración Unsplash](https://unsplash.com/developers)
 
 ```ruby
 
+`http://<your-canvas-domain>/plugins/canvadocs`
 `http://<your-canvas-domain>/plugins/tinychat`
 `http://<your-canvas-domain>/oauth_success?service=twitter`
 `http://<your-canvas-domain>/plugins/twitter`
