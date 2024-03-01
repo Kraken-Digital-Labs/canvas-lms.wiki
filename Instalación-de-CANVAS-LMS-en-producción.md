@@ -120,8 +120,8 @@ Codigo para instalar NVM correctamente para Canvas LMS
 curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.39.7/install.sh | bash
 source ~/.bashrc
 export NVM_DIR="$([ -z "${XDG_CONFIG_HOME-}" ] && printf %s "${HOME}/.nvm" || printf %s "${XDG_CONFIG_HOME}/nvm")"
-[ -s "$NVM_DIR/nvm.sh" ] && \. "$NVM_DIR/nvm.sh" # This loads nvm
-[ -s "$NVM_DIR/bash_completion" ] && \. "$NVM_DIR/bash_completion" # This loads nvm bash_completion
+[ -s "$NVM_DIR/nvm.sh" ] && \. "$NVM_DIR/nvm.sh"
+[ -s "$NVM_DIR/bash_completion" ] && \. "$NVM_DIR/bash_completion"
 source ~/.bashrc
 echo $NVM_DIR
 
@@ -142,7 +142,7 @@ nvm alias default v16.16.0
 
 ## Configurar Ruby utilizando RVM
 
-Realizar la instalación de Ruby 3.1.0 necesaria para CANVAS LMS
+Realizar la instalación de RVM necesaria para CANVAS LMS
 
 ```ruby
 
@@ -152,12 +152,26 @@ mkdir ~/.rvm
 echo '[[ -s "$HOME/.rvm/scripts/rvm" ]] && source "$HOME/.rvm/scripts/rvm"' >> ~/.bash_profile
 echo 'export PATH="$PATH:$HOME/.rvm/bin"' >> ~/.bashrc
 source ~/.bashrc
+unset GEM_HOME
+source ~/.rvm/scripts/rvm
 rvm autolibs disable
-rvm install 3.1.0
-rvm use 3.1.0 --default
-gem install rails -v 3.1.0
+rvm --version
 
 ```
+
+## Instalar Ruby utilizando RVM
+
+Instalación de Ruby 3.1.0 para CANVAS LMS
+
+```ruby
+
+rvm install 3.1.0
+rvm use 3.1.0 --default
+gem install rails --version 3.1.0
+ruby -v
+
+```
+
 
 ## Configurar Bundler utilizando GEM
 
@@ -166,8 +180,9 @@ Instación de bundler -v 2.4.19 para Canvas LMS
 ```ruby
 
 sudo gem install bundler -v 2.4.19
-#En caso de problema de dependecias correr
 sudo gem update --system
+#En caso de problema de dependecias correr
+sudo gem install bundler
 
 ```
 
