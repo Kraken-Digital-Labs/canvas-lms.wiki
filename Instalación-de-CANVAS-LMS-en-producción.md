@@ -57,6 +57,9 @@ XXXX
 
 
 ******************
+
+-------------------
+-------------------
 ##  Configurar el sistema
 
  Configurar el sistema con las siguientes Aplicaciones y lenguajes:
@@ -68,7 +71,8 @@ sudo apt-get upgrade
 
 ```
 
-
+-------------------
+-------------------
 ##  Configurar el sistema
 
  Configurar el sistema con las siguientes Aplicaciones y lenguajes:
@@ -79,6 +83,8 @@ sudo apt install build-essential software-properties-common git git-core curl wg
 
 ```
 
+-------------------
+-------------------
 ## Instalar Webmin
 
 Instalación del sistema Webmin para el monitoreo del servidor
@@ -94,7 +100,8 @@ sudo systemctl restart webmin
 
 ```
 
-
+-------------------
+-------------------
 ## Instalación de PostgreSQL
 
 Configuración e instalación de PostgreSQL
@@ -114,6 +121,8 @@ sudo systemctl enable postgresql
 
 ```
 
+-------------------
+-------------------
 ## Configuración de usuario del sistema en PostgreSQL
 
 Configuración y adecuación de usuario en PostgreSQL, 
@@ -126,7 +135,8 @@ sudo -u postgres psql -c "alter user $USER with superuser" postgres
 
 ```
 
-
+-------------------
+-------------------
 ## Configuración de usuario y Base de datos en PostgreSQL
 
 Codigo para instalar NVM correctamente para Canvas LMS
@@ -140,7 +150,8 @@ sudo -u postgres createdb canvas_production --owner=canvas
 ```
 
 
-
+-------------------
+-------------------
 ## Configurar Node.js utilizando NVM
 
 Codigo para instalar NVM correctamente para Canvas LMS
@@ -157,6 +168,8 @@ echo $NVM_DIR
 
 ```
 
+-------------------
+-------------------
 ## Instalar Node.js utilizando NVM
 
 Codigo para instalar Node.js v16.16.0 correctamente para Canvas LMS
@@ -169,7 +182,8 @@ nvm alias default v16.16.0
 
 ```
 
-
+-------------------
+-------------------
 ## Configurar Ruby utilizando RVM
 
 Realizar la instalación de RVM necesaria para CANVAS LMS
@@ -188,6 +202,8 @@ rvm autolibs disable
 
 ```
 
+-------------------
+-------------------
 ## Instalar Ruby utilizando RVM
 
 Instalación de Ruby 3.1.0 para CANVAS LMS
@@ -200,7 +216,8 @@ gem install rails --version 3.1.0
 
 ```
 
-
+-------------------
+-------------------
 ## Configurar Bundler utilizando GEM
 
 Instación de bundler -v 2.4.19 para Canvas LMS
@@ -217,7 +234,8 @@ sudo gem install bundler
 
 ```
 
-
+-------------------
+-------------------
 ## Instalando librerias de apoyo en GEM
 
 Instación gemas para Canvas LMS
@@ -228,7 +246,8 @@ install archive tempdir archive-tar-minitar rubocop brakeman reek
 
 ```
 
-
+-------------------
+-------------------
 ## Instalar Yarn 
 
 Instación de Yarn 1.19.1-1 para Canvas LMS
@@ -241,8 +260,9 @@ sudo apt update
 sudo apt install -y yarn=1.19.1-1
 sudo npm -g install yarn
 ```
----------
 
+-------------------
+-------------------
 ## Instalación de SSL en Apache
 
 Configuración adicional de Apache2 para la instalación de SSL
@@ -253,6 +273,8 @@ sudo certbot --apache -d lms.paisdelconocimiento.org
 
 ```
 
+-------------------
+-------------------
 ## Renovación en crontab -e:
 
 Renovación cada 90 días de los certificados SSL
@@ -263,6 +285,8 @@ Renovación cada 90 días de los certificados SSL
 
 ```
 
+-------------------
+-------------------
 ## Instalación de Passenger
 
 Comandos necesarios para instalar y correr Passenger
@@ -275,7 +299,8 @@ sudo apt-get update
 
 ```
 
-
+-------------------
+-------------------
 ## Configuración adicional de Apache2 y sus módulos adicionales
 
 En /etc/apache2/mods-available/passenger.conf adecuar las siguientes lineas
@@ -290,6 +315,8 @@ sudo systemctl restart apache2
 
 ```
 
+-------------------
+-------------------
 ## Configuración adicional de Apache2 para adecuar Passenger
 
 En /etc/apache2/mods-available/passenger.conf adecuar las siguientes lineas
@@ -303,6 +330,8 @@ PassengerPreloadBundler On
 
 ```
 
+-------------------
+-------------------
 ## Revisar Passenger
 
 En /etc/apache2/sites-available/canvas.conf adecuar las siguientes lineas
@@ -316,7 +345,8 @@ sudo /usr/sbin/passenger-memory-stats
 ```
 
 
-
+-------------------
+-------------------
 ## Configuración de ProxyPass
 
 En /etc/apache2/sites-available/canvas.conf adecuar las siguientes lineas
@@ -329,6 +359,8 @@ ProxyPassReverse /api/session http://localhost:3001/api/session
 
 ```
 
+-------------------
+-------------------
 ## Revisar Versiones
 
 Revisar que las versiones esten correctas para instalar correctamente para Canvas LMS
@@ -348,13 +380,11 @@ nvm ls
 nvm ls-remote
 
 ```
------------------------------------------
-Instalación de Canvas ZZZZ
------------------------------------------
+[[ #lainstalacion ]]
+[[▬▬ι═══════ﺤ    -═══════ι▬▬]]
 
-
-
-
+-------------------
+-------------------
 ## Repositorio de Canvas LMS desde Github
 
 Una vez que tenga una copia de Git instalada en su sistema, obtener la fuente más reciente para Canvas es tan simple como consultar el código del repositorio, así:
@@ -368,6 +398,8 @@ git checkout prod
 
 ```
 
+-------------------
+-------------------
 ## Directorio de instalación de Canvas LMS
 
 Una vez que tenga una copia de canvas descargada en su sistema debe asegurarse que quede en:
@@ -384,7 +416,8 @@ ls
 
 ```
 
-
+-------------------
+-------------------
 ## Instalar dependencias de NodeJS
 
 Canvas requiere una serie de dependencias de NodeJS para construir y ejecutar. Las instalaremos con yarn
@@ -395,10 +428,8 @@ yarn install --verbose
 
 ```
 
-
-
------------------------------------------
-
+-------------------
+-------------------
 ## Arrancar Canvas LMS al inicio
 
 Configuración para arranque al inicio de Canvas LMS
@@ -409,6 +440,8 @@ sudo update-rc.d canvas_init defaults
 sudo /etc/init.d/canvas_init start
 ```
 
+-------------------
+-------------------
 ## Reiniciar para tomar cambios
 
 Reiniciar con el siguiente comando para reiniciar Canvas LMS y tomar todos los cambios
@@ -418,9 +451,12 @@ Reiniciar con el siguiente comando para reiniciar Canvas LMS y tomar todos los c
 sudo /etc/init.d/apache2 restart && sudo /etc/init.d/canvas_init restart
 
 ```
-[[ #lasconfiguraciones ]]
-[[--------------------------------------]]
 
+[[ #lasconfiguraciones ]]
+[[▬▬ι═══════ﺤ    -═══════ι▬▬]]
+
+-------------------
+-------------------
 ## Configurar envio por SMTP
 
 Configurar el envio de correo en Canvas LMS 
@@ -445,7 +481,8 @@ default_name: "{YOUR_FROM_NAME_ON_EMAILS}"
 
 ```
 
-
+-------------------
+-------------------
 ## Configuración de Canvas RCE API:
 
 Instalación de Canvas RCE API
@@ -459,6 +496,8 @@ npm audit fix
 
 ```
 
+-------------------
+-------------------
 ## Configuraciones adicionales para Canvas Data Secrets:
 
 Cambiar /var/canvas/config/vault_contents.yml:
@@ -472,7 +511,8 @@ Cambiar /var/canvas/config/vault_contents.yml:
 
 ```
 
-
+-------------------
+-------------------
 ## Configuración de variable de entorno para canvas
 
 ```ruby
@@ -484,6 +524,8 @@ CIPHER_PASSWORD=$(openssl rand -hex 16)
 sed -i "s/^\(NODE_ENV=\).*/\1production/; s/^\(ECOSYSTEM_SECRET=\).*/\1$ECOSYSTEM_SECRET/; s/^\(ECOSYSTEM_KEY=\).*/\1$ECOSYSTEM_KEY/; s/^\(CIPHER_PASSWORD=\).*/\1$CIPHER_PASSWORD/" .env
 ```
 
+-------------------
+-------------------
 ## Configuración adicional de X-Sendfile:
 
 En /var/canvas/config/environments/production-local.rb adecuar las siguientes lineas
@@ -494,6 +536,8 @@ config.action_dispatch.x_sendfile_header = 'X-Sendfile'
 
 ```
 
+-------------------
+-------------------
 ## Configuración adicional de REDIS configurar la cache store:
 
 En /var/canvas/config/cache_store.yml adicionar el siguinte codigo
@@ -509,7 +553,8 @@ production:
 
 ```
 
-
+-------------------
+-------------------
 ## Configuración adicional de REDIS configurar la cache store:
 
 En /var/canvas/config/redis.yml adicionar el siguinte codigo
@@ -522,7 +567,8 @@ production:
 
 ```
 
-
+-------------------
+-------------------
 ## Configurar el firewall::
 
 correr en la consola
@@ -539,7 +585,8 @@ sudo ufw enable
 sudo ufw reload
 
 ```
-
+-------------------
+-------------------
 ## Configuraciones de seguridad:
 
 correr en la consola
@@ -564,6 +611,7 @@ sudo /etc/init.d/apache2 restart && sudo /etc/init.d/canvas_init restart
 ```
 [[ #lasintegraciones ]]
 [[▬▬ι═══════ﺤ    -═══════ι▬▬]]
+
 -------------------
 -------------------
 ## APIs & integraciones
@@ -607,7 +655,7 @@ Recursos para [Configurar Clave LTI](https://community.canvaslms.com/t5/Admin-Gu
 |
 [Habilitar el informe de asistencia en línea de New Analytics](https://community.canvaslms.com/t5/Admin-Guide/How-do-I-enable-the-New-Analytics-Online-Attendance-report-in-an/ta-p/478614)
 
-------------------
+-------------------
 -------------------
 ## Apps EduAppCenter
 
