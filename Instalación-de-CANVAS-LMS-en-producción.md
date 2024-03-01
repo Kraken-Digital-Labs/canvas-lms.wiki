@@ -111,6 +111,18 @@ sudo systemctl enable postgresql
 
 ```
 
+## Configuración de Base de datos en PostgreSQL
+
+Configuración y adeuación de usuario en PostgreSQL
+
+```ruby
+
+sudo -u postgres createuser $USER
+sudo -u postgres psql -c "alter user $USER with superuser" postgres
+
+```
+
+
 ## Configurar Node.js utilizando NVM
 
 Codigo para instalar NVM correctamente para Canvas LMS
