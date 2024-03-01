@@ -255,6 +255,7 @@ En /etc/apache2/mods-available/passenger.conf adecuar las siguientes lineas
 
 sudo apt install -y libapache2-mod-passenger libapache2-mod-xsendfile
 sudo a2enmod proxy_http rewrite passenger ssl
+sudo apache2ctl restart
 sudo systemctl restart apache2
 
 ```
@@ -271,6 +272,20 @@ PassengerPreloadBundler On
 #PassengerFriendlyErrorPages On habilitar para debug
 
 ```
+
+## Revisar Passenger
+
+En /etc/apache2/sites-available/canvas.conf adecuar las siguientes lineas
+
+
+```python
+
+sudo /usr/bin/passenger-config validate-install
+sudo /usr/sbin/passenger-memory-stats
+
+```
+
+
 
 ## Configuración de ProxyPass
 
@@ -465,3 +480,15 @@ sudo find config/ -type f -exec chmod 400 {} +
 ```
 
 
+## Revisar integraciones
+
+correr en la consola
+
+```ruby
+[Twitter](http://dev.twitter.com/apps/new)
+`http://<your-canvas-domain>/oauth_success?service=twitter`
+`http://<your-canvas-domain>/plugins/twitter`
+[Unsplash](https://unsplash.com/developers)
+`http://<your-canvas-domain>/plugins/unsplash`
+
+```
