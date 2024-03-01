@@ -1,3 +1,35 @@
+##  Canvas LMS
+
+Canvas es un moderno sistema de gestión de aprendizaje (LMS) de código abierto de Instructure, Inc. que ayuda a hacer posible el aprendizaje a distancia. Un LMS como Canvas es una aplicación de software o tecnología basada en web que se utiliza para planificar, implementar y evaluar un proceso de aprendizaje específico. Esta guía lo ayuda a instalar todos sus requisitos previos, instalar Canvas LMS en Ubuntu, realizar las configuraciones de Canvas requeridas, asegurarse de que su configuración de Canvas sea segura y luego acceder a su configuración de Canvas. Esta guía utiliza la distribución Ubuntu 22.04.
+
+El resultado de seguir este proceso es la creación de un LMS Canvas autohospedado, en lugar de utilizar el sitio en línea. La ventaja de este enfoque es que tiene una configuración que puede personalizar fácilmente.
+
+Canvas es un moderno sistema de gestión de aprendizaje (LMS) de código abierto de Instructure, Inc. que ayuda a hacer posible el aprendizaje a distancia. Un LMS como Canvas es una aplicación de software o tecnología basada en web que se utiliza para planificar, implementar y evaluar un proceso de aprendizaje específico. Esta guía lo ayuda a instalar todos sus requisitos previos, instalar Canvas LMS en Ubuntu, realizar las configuraciones de Canvas requeridas, asegurarse de que su configuración de Canvas sea segura y luego acceder a su configuración de Canvas. Esta guía utiliza la distribución Ubuntu 22.04.
+
+##  Instalar requisitos previos
+
+Antes de poder clonar e instalar Canvas, debe asegurarse de que estén implementadas ciertas aplicaciones de requisitos previos. Además, su sistema debe cumplir con estos requisitos mínimos de hardware. Puede utilizar una CPU compartida en un sistema alojado, en lugar de una CPU dedicada:
+
+    150 GB de espacio disponible en el disco duro
+    8 GB de RAM
+    CPU de cuatro núcleos
+
+Las siguientes secciones le ayudarán a instalar el software que necesita antes de poder clonar e instalar Canvas. Aquí hay una lista rápida del software y las versiones utilizadas para esta guía:
+
+    Ruby versión 3.1 mínimo.
+    Apache versión 2.4.52 mínimo.
+    Versión de passenger 6.0.10 mínimo.
+    Git versión 2.34.1 mínimo.
+    PostgreSQL versión 12 mínimo, versión 16 utilizada como guía
+    Node.js versión v16.16.0, versión 10.19 no funciona
+    Redis versión 6.0.16
+
+Es posible que tenga uno o más de estos programas instalados. Para verificar la instalación, escriba el nombre del software seguido de --version, como git --version, y presione Entrar. Algunos productos, como Node.js, usan -v en lugar de --version. Si la versión que ha instalado es igual o superior a la versión utilizada para la guía, entonces no necesita realizar otra instalación. Si tiene una versión de software anterior, actualícela.
+
+También necesita instalar una aplicación de correo electrónico. Canvas utiliza este servicio de correo electrónico para enviar notificaciones a los usuarios. Existen numerosas opciones de servidores de correo electrónico y la que elija depende de cómo desee configurar el correo electrónico para su servidor. Una opción es utilizar un servicio de correo de terceros como Mailgun. Otra opción es instalar y configurar un servidor de correo electrónico local utilizando una combinación de productos como Postfix, Dovecot y MySQL. También puede utilizar un servidor de correo electrónico existente que ya tenga instalado. Para esta guía, necesita conocer los elementos básicos del correo electrónico, como el dominio del correo electrónico, el nombre de usuario y la contraseña de una cuenta de correo electrónico y la dirección del servidor del Protocolo simple de transferencia de correo (SMTP).
+
+-------------------
+-------------------
 [[ #laactualizacion ]]
 [[▬▬ι═══════ﺤ    -═══════ι▬▬]]
 -------------------
