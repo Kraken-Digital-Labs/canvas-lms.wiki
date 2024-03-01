@@ -72,7 +72,7 @@ sudo apt-get upgrade
 
 ```ruby
 
-sudo apt install build-essential software-properties-common git git-core curl wget make g++ dirmngr gnupg apt-transport-https ca-certificates certbot python3-certbot-apache screen gnupg2 openssl dnsmasq
+sudo apt install build-essential software-properties-common git git-core curl wget make g++ dirmngr gnupg apt-transport-https ca-certificates certbot python3-certbot-apache screen gnupg2 openssl dnsmasq 
 
 ```
 
@@ -194,7 +194,7 @@ Instación gemas para Canvas LMS
 
 ```ruby
 
-install archive tempdir archive-tar-minitar
+install archive tempdir archive-tar-minitar rubocop brakeman reek
 
 ```
 
@@ -209,9 +209,9 @@ curl -sS https://dl.yarnpkg.com/debian/pubkey.gpg | sudo gpg --dearmor -o /usr/s
 echo "deb [signed-by=/usr/share/keyrings/yarnkey.gpg] https://dl.yarnpkg.com/debian stable main" | sudo tee /etc/apt/sources.list.d/yarn.list > /dev/null
 sudo apt update
 sudo apt install -y yarn=1.19.1-1
-
+sudo npm -g install yarn
 ```
-
+---------
 
 ## Instalación de SSL en Apache
 
@@ -233,6 +233,18 @@ Renovación cada 90 días de los certificados SSL
 
 ```
 
+## Instalación de Passenger
+
+Comandos necesarios para instalar y correr Passenger
+
+```ruby
+
+curl https://oss-binaries.phusionpassenger.com/auto-software-signing-gpg-key.txt | gpg --dearmor | sudo tee /etc/apt/trusted.gpg.d/phusion.gpg >/dev/null
+sudo sh -c 'echo deb https://oss-binaries.phusionpassenger.com/apt/passenger jammy main > /etc/apt/sources.list.d/passenger.list'
+sudo apt-get update
+
+```
+
 
 ## Configuración adicional de Apache2 y sus módulos adicionales
 
@@ -241,7 +253,7 @@ En /etc/apache2/mods-available/passenger.conf adecuar las siguientes lineas
 
 ```ruby
 
-sudo apt install libapache2-mod-passenger libapache2-mod-xsendfile
+sudo apt install -y libapache2-mod-passenger libapache2-mod-xsendfile
 sudo a2enmod proxy_http rewrite passenger ssl
 sudo systemctl restart apache2
 
@@ -291,7 +303,23 @@ nvm ls
 nvm ls-remote
 
 ```
+-----------------------------------------
+Instalación de Canvas
+-----------------------------------------
 
+## Instalar dependencias de NodeJS
+
+Canvas requiere una serie de dependencias de NodeJS para construir y ejecutar. Las instalaremos con yarn
+
+```ruby
+
+yarn install --verbose
+
+```
+
+
+
+-----------------------------------------
 
 ## Arrancar Canvas LMS al inicio
 
