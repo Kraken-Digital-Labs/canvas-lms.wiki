@@ -429,7 +429,8 @@ cp config/dynamic_settings.yml.example config/dynamic_settings.yml
 
 ```
 
-Asegúrese de reemplazar desarrollo con producción en la parte superior del archivo ingresando en el archivo dynamic_settings.yml
+Asegúrese de reemplazar desarrollo con producción en la parte superior del archivo ingresando en el archivo.
+Luego en el archivo configurar y modificar el siguiente archivo /var/canvas/config/dynamic_settings.yml
 
 ```yaml
 
@@ -449,7 +450,8 @@ cd /var/canvas
 cp config/database.yml.example config/database.yml
 
 ```
-modifique el campo de contraseña para la entrada de la base de datos de producción como se muestra a continuación en database.yml
+modifique el campo de contraseña para la entrada de la base de datos de producción como se muestra a continuación.
+Luego en el archivo configurar y modificar el siguiente archivo /var/canvas/config/database.yml
 
 ```yaml
 
@@ -459,6 +461,41 @@ production:
   host: localhost
   username: canvas
   password: <secure_password_here>
+
+```
+
+-------------------
+-------------------
+## Configurar envio por SMTP
+
+Configurar el envio de correo en Canvas LMS 
+
+
+```ruby
+
+cd /var/canvas
+cp config/outgoing_mail.yml.example config/outgoing_mail.yml
+
+```
+
+Luego en el archivo configurar y modificar el siguiente archivo /var/canvas/config/outgoing_mail.yml
+
+```yaml
+
+enable_starttls_auto: false
+ssl: true
+
+production:
+address: smtp.gmail.com # Your SMTP server address
+port: "465" # Port 465 for SSL
+enable_starttls_auto: false # Disable TLS
+ssl: true # Enable SSL
+user_name: "{Your_SMTP_OR_GMAIL_USERNAME}"
+password: "{Your_SMTP_OR_GMAIL_PASSWORD}"
+authentication: cram_md5 # secure authentication
+domain: smtp.gmail.com # Your SMTP server address
+outgoing_address: "{YOUR_EMAIL}"
+default_name: "{YOUR_FROM_NAME_ON_EMAILS}"
 
 ```
 
@@ -488,32 +525,6 @@ sudo /etc/init.d/apache2 restart && sudo /etc/init.d/canvas_init restart
 
 [[ #lasconfiguraciones ]]
 [[▬▬ι═══════ﺤ    -═══════ι▬▬]]
-
--------------------
--------------------
-## Configurar envio por SMTP
-
-Configurar el envio de correo en Canvas LMS 
-modificar el siguiente archivo /var/canvas/config/outgoing_mail.yml
-
-```yaml
-
-enable_starttls_auto: false
-ssl: true
-
-production:
-address: smtp.gmail.com # Your SMTP server address
-port: "465" # Port 465 for SSL
-enable_starttls_auto: false # Disable TLS
-ssl: true # Enable SSL
-user_name: "{Your_SMTP_OR_GMAIL_USERNAME}"
-password: "{Your_SMTP_OR_GMAIL_PASSWORD}"
-authentication: cram_md5 # secure authentication
-domain: smtp.gmail.com # Your SMTP server address
-outgoing_address: "{YOUR_EMAIL}"
-default_name: "{YOUR_FROM_NAME_ON_EMAILS}"
-
-```
 
 -------------------
 -------------------
