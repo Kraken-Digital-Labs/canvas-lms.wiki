@@ -596,13 +596,15 @@ Recursos para [Configurar Clave LTI](https://community.canvaslms.com/t5/Admin-Gu
 
 Sitios de External Apps
 
-Office 365 [URL](https://www.eduappcenter.com/apps/639?filter_text=microsoft)
+Office 365 
+[URL](https://www.eduappcenter.com/apps/639?filter_text=microsoft)
 |
 [XML](https://office365-iad-prod.instructure.com/config.xml)
 |
 [Key](https://office365-iad-prod.instructure.com/)
 
-Microsoft One Note [URL](https://www.eduappcenter.com/apps/356?filter_text=microsoft)
+Microsoft One Note 
+[URL](https://www.eduappcenter.com/apps/356?filter_text=microsoft)
 |
 [XML](https://www.onenote.com/lti/xmlconfiguration)
 |
@@ -610,117 +612,140 @@ Microsoft One Note [URL](https://www.eduappcenter.com/apps/356?filter_text=micro
 |
 [Video](https://www.youtube.com/watch?v=zx1zzxgy9fI)
 
-Youtube [URL](https://www.eduappcenter.com/apps/163?filter_text=Google)
+Youtube 
+[URL](https://www.eduappcenter.com/apps/163?filter_text=Google)
 |
 [XML](https://www.edu-apps.org/lti_public_resources/config.xml?id=youtube&channel_name=MICANAL)
 
-LTI Maps [URL](https://www.eduappcenter.com/apps/123?filter_text=Google)
+LTI Maps 
+[URL](https://www.eduappcenter.com/apps/123?filter_text=Google)
 |
 [XML](https://bltools.creighton.edu/lti/ltimaps/config.xml)
 
-Labsland [URL](https://www.eduappcenter.com/apps/1018?filter_text=labs)
+Labsland 
+[URL](https://www.eduappcenter.com/apps/1018?filter_text=labs)
 |
 [XML](https://labsland.com/lti/canvas.xml)
 
-Discovery [URL](https://www.eduappcenter.com/apps/218?filter_text=edu)
+Discovery 
+[URL](https://www.eduappcenter.com/apps/218?filter_text=edu)
 |
 [XML](https://www.eduappcenter.com/configurations/guh9gwb1wdpsa6me.xml)
 
-Kaltura [URL](https://www.eduappcenter.com/apps/278?filter_text=video)
+Kaltura 
+[URL](https://www.eduappcenter.com/apps/278?filter_text=video)
 |
 [XML](https://canvas-config.kaf.kaltura.com/canvas/config/createxml?format=xml&menuItemLabel=Media+Gallery)
 
-Studio Web [URL](https://www.eduappcenter.com/apps/253?filter_text=prog)
+Studio Web 
+[URL](https://www.eduappcenter.com/apps/253?filter_text=prog)
 |
 [XML](https://www.eduappcenter.com/configurations/atbrzhbfcfpo81db.xml)
 https://knowledge.kaltura.com/help/kaltura-video-app-for-canvas-deployment-guide-lti-13
 
-MyEducator [URL](https://www.eduappcenter.com/apps/1199?filter_text=apps)
+MyEducator 
+[URL](https://www.eduappcenter.com/apps/1199?filter_text=apps)
 |
 [XML](https://app.myeducator.com/links/canvas_connect.xml_config)
 
-Atomic Search [URL](https://www.eduappcenter.com/apps/806?filter_text=search)
+Atomic Search 
+[URL](https://www.eduappcenter.com/apps/806?filter_text=search)
 |
 [XML](https://www.atomicjolt.com/atomic-jolt-apps)
 
-Vimeo [URL](https://www.eduappcenter.com/apps/164?filter_text=video)
+Vimeo 
+[URL](https://www.eduappcenter.com/apps/164?filter_text=video)
 |
 [XML](https://www.eduappcenter.com/configurations/7ebpoyrycqwqivxe.xml)
 
-Dropbox [URL](https://www.eduappcenter.com/apps/6084?filter_text=storage)
+Dropbox 
+[URL](https://www.eduappcenter.com/apps/6084?filter_text=storage)
 |
 [XML](https://www.eduappcenter.com/configurations/zp950kaep9yn860x.xml)
 
-Codelab [URL](https://www.eduappcenter.com/apps/1203?filter_text=python)
+Codelab 
+[URL](https://www.eduappcenter.com/apps/1203?filter_text=python)
 |
 [XML](https://codelab.turingscraft.com/codelab/jsp/LTI/config.xml)
 
-Code Hl [URL](https://www.eduappcenter.com/apps/6199?filter_text=python)
+Code Hl 
+[URL](https://www.eduappcenter.com/apps/6199?filter_text=python)
 |
 [XML](https://code-highlight.wyelearning.com/config.xml)
 
-Interactive Video [URL](https://www.eduappcenter.com/apps/682?filter_text=microsoft)
+Interactive Video 
+[URL](https://www.eduappcenter.com/apps/682?filter_text=microsoft)
 |
 [XML](https://www.eduappcenter.com/configurations/wy0ykzumj386wunw.xml)
 |
 [Conf](https://feedbackfruits.com/integrations/canvas)
 
-Kami [URL](https://www.eduappcenter.com/apps/1186?filter_text=microsoft)
+Kami 
+[URL](https://www.eduappcenter.com/apps/1186?filter_text=microsoft)
 |
 [XML](https://api.kamihq.com/lti/config.xml)
 |
 [Conf](https://web.kamihq.com/web/viewer.html?redirect=customer_panel)
 
-Microsoft One Note [URL](https://www.eduappcenter.com/apps/356?filter_text=microsoft)
+Microsoft One Note 
+[URL](https://www.eduappcenter.com/apps/356?filter_text=microsoft)
 |
 [XML](https://community.canvaslms.com/t5/Student-Guide/How-do-I-subscribe-to-the-Calendar-feed-using-Google-Calendar-as/ta-p/535)
 |
 [Conf](https://www.onenote.com/lti)
 |
 
+Lucidchart
+[URL](https://www.eduappcenter.com/apps/1005?filter_text=drive)
+|
+[XML](https://lucid.app/lti/chart/config.xml)
+|
+[Conf](https://lucid.app/users/login#/login#Canvas)
+|
+
+
+
 ## Funcionalidades
 
 Sitios para adecuar otras funcionalidades
 
-Calendarios [Suscribir Calendario Google en usuario](https://community.canvaslms.com/t5/Student-Guide/How-do-I-subscribe-to-the-Calendar-feed-using-Google-Calendar-as/ta-p/535) | [Suscribir Calendario Google en Instructor](https://community.canvaslms.com/t5/Instructor-Guide/How-do-I-subscribe-to-the-Calendar-feed-using-Google-Calendar-as/ta-p/640) | [Configurar calendario Google](https://support.google.com/calendar/answer/41207?hl=en) | [Configurar calendario Outlook](https://community.canvaslms.com/t5/Student-Guide/How-do-I-subscribe-to-the-Calendar-feed-using-Outlook-com-as-a/ta-p/285) |
+Calendarios 
+[Suscribir Calendario Google en usuario](https://community.canvaslms.com/t5/Student-Guide/How-do-I-subscribe-to-the-Calendar-feed-using-Google-Calendar-as/ta-p/535) | [Suscribir Calendario Google en Instructor](https://community.canvaslms.com/t5/Instructor-Guide/How-do-I-subscribe-to-the-Calendar-feed-using-Google-Calendar-as/ta-p/640) | [Configurar calendario Google](https://support.google.com/calendar/answer/41207?hl=en) | [Configurar calendario Outlook](https://community.canvaslms.com/t5/Student-Guide/How-do-I-subscribe-to-the-Calendar-feed-using-Outlook-com-as-a/ta-p/285) |
 
-Google Drive
-https://community.canvaslms.com/t5/Student-Guide/How-do-I-submit-a-Google-Drive-file-or-URL-as-an-assignment/ta-p/416665
-Google Docs
-https://community.canvaslms.com/t5/Instructor-Guide/How-do-I-create-a-Google-Docs-collaboration-as-an-instructor/ta-p/634
-RSS Feed Instructor
-https://community.canvaslms.com/t5/Instructor-Guide/How-do-I-add-an-external-RSS-feed-to-an-announcement-as-an/ta-p/771
-https://community.canvaslms.com/t5/Instructor-Guide/How-do-I-subscribe-to-the-Announcements-RSS-feed-as-an/ta-p/767
-RSS Feed Estudiante
-https://community.canvaslms.com/t5/Student-Guide/How-do-I-add-an-external-RSS-feed-to-an-announcement-as-a/ta-p/449
-https://community.canvaslms.com/t5/Student-Guide/How-do-I-subscribe-to-the-Announcements-RSS-feed-as-a-student/ta-p/448
-Podcast
-https://community.canvaslms.com/t5/Canvas-Question-Forum/Canvas-RSS-Feed-with-iTunes-Connect-Podcasts/m-p/206830#M107764
+Google 
+[Asignación con Google Drive](https://community.canvaslms.com/t5/Student-Guide/How-do-I-submit-a-Google-Drive-file-or-URL-as-an-assignment/ta-p/416665) |
+[Asignación con Google Docs](https://community.canvaslms.com/t5/Instructor-Guide/How-do-I-create-a-Google-Docs-collaboration-as-an-instructor/ta-p/634) |
+
+
+RSS
+[RSS Feed Instructor Agregar](https://community.canvaslms.com/t5/Instructor-Guide/How-do-I-add-an-external-RSS-feed-to-an-announcement-as-an/ta-p/771) |
+[RSS Feed Instructor Suscribirse](https://community.canvaslms.com/t5/Instructor-Guide/How-do-I-subscribe-to-the-Announcements-RSS-feed-as-an/ta-p/767) |
+[RSS Feed Estudiante Agregar](https://community.canvaslms.com/t5/Student-Guide/How-do-I-add-an-external-RSS-feed-to-an-announcement-as-a/ta-p/449) |
+[RSS Feed Estudiante Suscribirse](https://community.canvaslms.com/t5/Student-Guide/How-do-I-subscribe-to-the-Announcements-RSS-feed-as-a-student/ta-p/448) |
+
+
+Podcasts
+[Agregar Podcast](https://community.canvaslms.com/t5/Canvas-Question-Forum/Canvas-RSS-Feed-with-iTunes-Connect-Podcasts/m-p/206830#M107764) |
+
 
 SCORM
-https://community.canvaslms.com/t5/Instructor-Guide/How-do-I-import-SCORM-files-as-an-assignment/ta-p/673
-https://community.canvaslms.com/t5/Instructor-Guide/How-do-I-import-SCORM-files-as-a-page/ta-p/424015
-https://community.canvaslms.com/t5/Gu%C3%ADa-del-Instructor/C%C3%B3mo-hago-para-copiar-contenido-de-otro-curso-de-Canvas-usando/ta-p/2192
+[Importar SCORM como asignación](https://community.canvaslms.com/t5/Instructor-Guide/How-do-I-import-SCORM-files-as-an-assignment/ta-p/673) |
+[Importar SCORM como página](https://community.canvaslms.com/t5/Instructor-Guide/How-do-I-import-SCORM-files-as-a-page/ta-p/424015) |
+[Copiar contenido de curso a curso](https://community.canvaslms.com/t5/Gu%C3%ADa-del-Instructor/C%C3%B3mo-hago-para-copiar-contenido-de-otro-curso-de-Canvas-usando/ta-p/2192) |
 
-Lucidchart
-https://www.eduappcenter.com/apps/1005?filter_text=drive
-https://lucid.app/users/login#/login#Canvas
-https://lucid.app/lti/chart/config.xml
+Microsoft Teams
+[Reuniones de Teams](https://support.microsoft.com/es-es/topic/use-las-reuniones-de-microsoft-teams-en-lms-11b6095d-f90b-42b9-ab77-4dcff2bb3b76) |
 
-teams
-https://support.microsoft.com/es-es/topic/use-las-reuniones-de-microsoft-teams-en-lms-11b6095d-f90b-42b9-ab77-4dcff2bb3b76
+SIS
+[importar SIS](https://community.canvaslms.com/t5/Admin-Guide/How-do-I-format-CSV-text-files-for-uploading-SIS-data-into-a/ta-p/216) |
 
-import SIS
-https://community.canvaslms.com/t5/Admin-Guide/How-do-I-format-CSV-text-files-for-uploading-SIS-data-into-a/ta-p/216
+Canva Design
+[Conectar Canva](https://www.canva.com/es_co/help/connect-to-canvas/) |
+[Conectar Canva a Canvas LMS](https://www.canva.com/es_co/help/connect-canva-to-lms/) |
+[Usando Canvas LMS con Canva](https://www.canva.com/es_co/help/using-canvas-lms/) |
+[Canva para la educación](https://www.canva.com/es_co/help/about-canva-for-education/) |
+[Enviar asignaciones de CAnva](https://www.canva.com/es_co/help/submit-canvas-assignments/) |
 
-Canvas
-https://www.canva.com/es_co/help/connect-to-canvas/
-https://www.canva.com/es_co/help/connect-canva-to-lms/
-https://www.canva.com/es_co/help/using-canvas-lms/
-https://www.canva.com/es_co/help/about-canva-for-education/
-https://www.canva.com/es_co/help/submit-canvas-assignments/
-------------------
-------------------
 
 
 ## Revisar integraciones
@@ -774,20 +799,14 @@ curl http://<your-canvas-domain>/plugins/
 </cross-domain-policy>
 ```
 
----------------------------
-STUFF
-_---------------------------
+## Links de Interes
 
-https://bit4learn.com/es/crear-y-vender-cursos-online/
+[Vender Cursos](https://bit4learn.com/es/crear-y-vender-cursos-online/) |
+[Qué es Canvas](https://bit4learn.com/es/lms/canvas-lms/) |
+[Guia de Canvas](https://www.webhostingzone.org/es/blog/revolucionar-la-educacion-con-canvas-lms-guia-completa-y-analisis-de-precios) |
+[]() |
 
-https://bit4learn.com/es/lms/canvas-lms/
-
-https://www.webhostingzone.org/es/blog/revolucionar-la-educacion-con-canvas-lms-guia-completa-y-analisis-de-precios
-
-
-____________________________
-
-Links
+## Bibliografia
 
 
 https://elearningevolve.com/blog/install-canvas-lms/
