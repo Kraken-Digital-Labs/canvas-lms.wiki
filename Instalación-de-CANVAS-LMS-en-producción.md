@@ -553,7 +553,8 @@ sudo /etc/init.d/apache2 restart && sudo /etc/init.d/canvas_init restart
 ```
 [[#theend]]
 
-
+-------------------
+-------------------
 ## APIs & integraciones
 
 Sitios para APIS, Integraciones & Apps
@@ -566,10 +567,13 @@ Recursos de [API de Canva LMS](https://canvas.instructure.com/doc/api/all_resour
 
 Recursos de [API de EduAppCenter](https://www.eduappcenter.com/docs/basics/post_parameters)
 
-https://community.canvaslms.com/t5/Admin-Guide/tkb-p/admin
-https://community.canvaslms.com/t5/Canvas-Resource-Documents/Canvas-Account-Comparison/ta-p/387052
+Recursos de [Administración](https://community.canvaslms.com/t5/Admin-Guide/tkb-p/admin)
+
+Recursos de [Comparación](https://community.canvaslms.com/t5/Canvas-Resource-Documents/Canvas-Account-Comparison/ta-p/387052)
 
 
+-------------------
+-------------------
 ## Apps & integraciones
 
 Sitios las Integraciones de External Apps
@@ -594,7 +598,6 @@ Recursos para [Configurar Clave LTI](https://community.canvaslms.com/t5/Admin-Gu
 
 ------------------
 -------------------
-
 ## Apps EduAppCenter
 
 Sitios de External Apps
@@ -605,6 +608,7 @@ Office 365
 [XML](https://office365-iad-prod.instructure.com/config.xml)
 |
 [Key](https://office365-iad-prod.instructure.com/)
+|
 
 Microsoft One Note 
 [URL](https://www.eduappcenter.com/apps/356?filter_text=microsoft)
@@ -614,26 +618,31 @@ Microsoft One Note
 [Conf](https://www.onenote.com/lti)
 |
 [Video](https://www.youtube.com/watch?v=zx1zzxgy9fI)
+|
 
 Youtube 
 [URL](https://www.eduappcenter.com/apps/163?filter_text=Google)
 |
 [XML](https://www.edu-apps.org/lti_public_resources/config.xml?id=youtube&channel_name=MICANAL)
+|
 
 LTI Maps 
 [URL](https://www.eduappcenter.com/apps/123?filter_text=Google)
 |
 [XML](https://bltools.creighton.edu/lti/ltimaps/config.xml)
+|
 
 Labsland 
 [URL](https://www.eduappcenter.com/apps/1018?filter_text=labs)
 |
 [XML](https://labsland.com/lti/canvas.xml)
+|
 
 Discovery 
 [URL](https://www.eduappcenter.com/apps/218?filter_text=edu)
 |
 [XML](https://www.eduappcenter.com/configurations/guh9gwb1wdpsa6me.xml)
+|
 
 Kaltura 
 [URL](https://www.eduappcenter.com/apps/278?filter_text=video)
@@ -641,43 +650,51 @@ Kaltura
 [XML](https://canvas-config.kaf.kaltura.com/canvas/config/createxml?format=xml&menuItemLabel=Media+Gallery)
 |
 [CONF](https://knowledge.kaltura.com/help/kaltura-video-app-for-canvas-deployment-guide-lti-13)
+1
 
 
 Studio Web 
 [URL](https://www.eduappcenter.com/apps/253?filter_text=prog)
 |
 [XML](https://www.eduappcenter.com/configurations/atbrzhbfcfpo81db.xml)
+|
 
 
 MyEducator 
 [URL](https://www.eduappcenter.com/apps/1199?filter_text=apps)
 |
 [XML](https://app.myeducator.com/links/canvas_connect.xml_config)
+|
 
 Atomic Search 
 [URL](https://www.eduappcenter.com/apps/806?filter_text=search)
 |
 [XML](https://www.atomicjolt.com/atomic-jolt-apps)
+|
 
 Vimeo 
 [URL](https://www.eduappcenter.com/apps/164?filter_text=video)
 |
 [XML](https://www.eduappcenter.com/configurations/7ebpoyrycqwqivxe.xml)
+|
 
 Dropbox 
 [URL](https://www.eduappcenter.com/apps/6084?filter_text=storage)
 |
 [XML](https://www.eduappcenter.com/configurations/zp950kaep9yn860x.xml)
+|
 
 Codelab 
 [URL](https://www.eduappcenter.com/apps/1203?filter_text=python)
 |
 [XML](https://codelab.turingscraft.com/codelab/jsp/LTI/config.xml)
+|
 
 Code Hl 
 [URL](https://www.eduappcenter.com/apps/6199?filter_text=python)
 |
 [XML](https://code-highlight.wyelearning.com/config.xml)
+|
 
 Interactive Video 
 [URL](https://www.eduappcenter.com/apps/682?filter_text=microsoft)
@@ -685,6 +702,7 @@ Interactive Video
 [XML](https://www.eduappcenter.com/configurations/wy0ykzumj386wunw.xml)
 |
 [Conf](https://feedbackfruits.com/integrations/canvas)
+|
 
 Kami 
 [URL](https://www.eduappcenter.com/apps/1186?filter_text=microsoft)
@@ -692,6 +710,7 @@ Kami
 [XML](https://api.kamihq.com/lti/config.xml)
 |
 [Conf](https://web.kamihq.com/web/viewer.html?redirect=customer_panel)
+|
 
 Microsoft One Note 
 [URL](https://www.eduappcenter.com/apps/356?filter_text=microsoft)
@@ -710,7 +729,8 @@ Lucidchart
 |
 
 
-
+-------------------
+-------------------
 ## Funcionalidades
 
 Sitios para adecuar otras funcionalidades
@@ -753,7 +773,8 @@ Canva Design
 [Enviar asignaciones de CAnva](https://www.canva.com/es_co/help/submit-canvas-assignments/) |
 
 
-
+-------------------
+-------------------
 ## Revisar integraciones
 
 Sitios para integraciones en Canvas LMS e ingresar Tokens, Códigos, URLS o las application Access Key y las Secret Key
@@ -794,7 +815,8 @@ curl http://<your-canvas-domain>/plugins/
 
 ```
 
-
+-------------------
+-------------------
 ## Adecuar politicas para integraciones externas
 
 
@@ -805,13 +827,16 @@ curl http://<your-canvas-domain>/plugins/
 </cross-domain-policy>
 ```
 
+-------------------
+-------------------
 ## Links de Interes
 
 [Vender Cursos](https://bit4learn.com/es/crear-y-vender-cursos-online/) |
 [Qué es Canvas](https://bit4learn.com/es/lms/canvas-lms/) |
 [Guia de Canvas](https://www.webhostingzone.org/es/blog/revolucionar-la-educacion-con-canvas-lms-guia-completa-y-analisis-de-precios) |
 
-
+-------------------
+-------------------
 ## Bibliografia
 
 
