@@ -418,9 +418,8 @@ Reiniciar con el siguiente comando para reiniciar Canvas LMS y tomar todos los c
 sudo /etc/init.d/apache2 restart && sudo /etc/init.d/canvas_init restart
 
 ```
-[[#lasconfiguraciones]]
-[[-------------------]]
-[[-------------------]]
+[[ #lasconfiguraciones ]]
+[[--------------------------------------]]
 
 ## Configurar envio por SMTP
 
@@ -563,8 +562,8 @@ Reiniciar con el siguiente comando para reiniciar Canvas LMS y tomar todos los c
 sudo /etc/init.d/apache2 restart && sudo /etc/init.d/canvas_init restart
 
 ```
-[[#lasconfiguraciones]]
-[[-------------------]]-------------------]]
+[[ #lasintegraciones ]]
+[[--------------------------------------]]
 -------------------
 -------------------
 ## APIs & integraciones
