@@ -285,6 +285,81 @@ sudo systemctl restart apache2
 
 -------------------
 -------------------
+## Archivo de configuración del sitio en Apache con Canvas LMS y SSL
+
+```ruby
+
+sudo unlink /etc/apache2/sites-enabled/000-default.conf
+sudo unlink /etc/apache2/sites-enabled/000-default-ssl.conf
+
+```
+Ahora, necesitamos crear un VirtualHost para su aplicación. En Debian/Ubuntu, necesitaremos crear un nuevo archivo llamado _/etc/apache2/sites-available/canvas_. En otras configuraciones, busque dónde coloca las definiciones de VirtualHosts.
+En el nuevo archivo, o en el nuevo lugar, dependiendo, desea colocar el siguiente fragmento. **Querrá modificar** las líneas designadas _ServerName_, _ServerAdmin_, _DocumentRoot_, _SetEnv_, _Directory_, y probablemente _SSLCertificateFile_ y _SSLCertificateKeyFile_
+
+En /etc/apache2/sites-available/canvas.conf adecuar las siguientes lineas
+
+```
+<VirtualHost *:80>
+  ServerName lms.paisdelconocimiento.org
+  ServerAlias www.lms.paisdelconocimiento.org
+  ServerAdmin juan.villa@paisdelconocimiento.org
+  DocumentRoot /var/canvas/public
+  PassengerRuby /usr/bin/ruby3.1
+  PassengerAppEnv production
+  RewriteEngine On
+  RewriteCond %{HTTP:X-Forwarded-Proto} !=https
+  RewriteCond %{REQUEST_URI} !^/health_check
+  RewriteRule (.*) https://%{HTTP_HOST}%{REQUEST_URI} [L]
+  ErrorLog /var/log/apache2/canvas_errors.log
+  LogLevel warn
+  CustomLog /var/log/apache2/canvas_access.log combined
+  SetEnv RAILS_ENV production
+  <Directory /var/canvas/public>
+    Options All
+    AllowOverride All
+    Require all granted
+  </Directory>
+</VirtualHost>
+# If you are only serving HTTP behind a HTTPS-terminating load balancer, skip the next VirtualHost
+<VirtualHost *:443>
+  ServerName lms.paisdelconocimiento.org
+  ServerAlias www.lms.paisdelconocimiento.org
+  ServerAdmin juan.villa@paisdelconocimiento.org
+  DocumentRoot /var/canvas/public
+  PassengerRuby /usr/bin/ruby3.1
+  PassengerAppEnv production
+  RailsEnv production
+  ErrorLog /var/log/apache2/canvas_errors.log
+  LogLevel warn
+  CustomLog /var/log/apache2/canvas_ssl_access.log combined
+  SSLEngine on
+  BrowserMatch "MSIE [17-9]" ssl-unclean-shutdown
+  # the following ssl certificate files are generated for you from the ssl-cert package.
+  SSLCertificateFile /etc/letsencrypt/live/lms.paisdelconocimiento.org/fullchain.pem
+  SSLCertificateKeyFile /etc/letsencrypt/live/lms.paisdelconocimiento.org/privkey.pem
+  Include /etc/letsencrypt/options-ssl-apache.conf
+  XSendFile On
+  XSendFilePath /var/canvas
+  ProxyPass /api/session http://localhost:3001/api/session
+  ProxyPassReverse /api/session http://localhost:3001/api/session
+  SetEnv RAILS_ENV production
+  <Directory /var/canvas/public>
+    Options All
+    AllowOverride All
+    Require all granted
+  </Directory>
+</VirtualHost>
+```
+
+Y finalmente, si creó esto como su propio archivo dentro de _/etc/apache2/sites-available_, necesitaremos convertirlo en un sitio habilitado.
+
+```
+sudo a2ensite canvas
+```
+
+
+-------------------
+-------------------
 ## Configuración adicional de Apache2 para adecuar Passenger
 
 En /etc/apache2/mods-available/passenger.conf adecuar las siguientes lineas
@@ -316,10 +391,13 @@ sudo /usr/sbin/passenger-memory-stats
 -------------------
 ## Configuración de XSendFile
 
+Optimización de descargas de archivos
+
+Si almacena archivos cargados localmente, en lugar de en S3, puede optimizar la descarga de archivos utilizando el encabezado X-Sendfile. Primero asegúrese de que Apache tenga mod_xsendfile instalado y habilitado.
 En `config/environments/production.rb` encontrará la línea `config.action_dispatch.x_sendfile_header` necesaria, pero comentada. Le recomendamos que cree un archivo `/var/canvas/config/environments/production-local.rb` y agregue la línea sin comentar a ese archivo, para evitar futuros conflictos de fusión.
 
 
-```python
+```ruby
 
 # Specifies the header that your web server uses for directly sending files
 # If you have mod_xsendfile enabled in apache:
@@ -331,10 +409,19 @@ config.action_dispatch.x_sendfile_header = 'X-Sendfile'
 
 En su host virtual de lienzo en /etc/apache2/sites-available/canvas.conf, agregue las dos directivas siguientes
 
-```python
+```ruby
 
 XSendFile On
 XSendFilePath /var/canvas
+
+```
+
+Probar su funcionamiento con
+
+
+```ruby
+
+sudo apachectl -M | sort
 
 ```
 
