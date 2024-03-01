@@ -346,7 +346,7 @@ nvm ls-remote
 
 ```
 -----------------------------------------
-Instalación de Canvas
+Instalación de Canvas ZZZZ
 -----------------------------------------
 
 
@@ -364,6 +364,17 @@ cd canvas
 git checkout prod
 
 ```
+
+## Directorio de instalación de Canvas LMS
+
+Una vez que tenga una copia de canvas descargada en su sistema debe asegurarse que quede en :
+
+```ruby
+
+/var/canvas
+
+```
+
 
 ## Instalar dependencias de NodeJS
 
