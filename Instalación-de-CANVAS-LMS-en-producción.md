@@ -719,12 +719,17 @@ STUFF
 _---------------------------
 
 https://bit4learn.com/es/crear-y-vender-cursos-online/
+
 https://bit4learn.com/es/lms/canvas-lms/
+
 https://www.webhostingzone.org/es/blog/revolucionar-la-educacion-con-canvas-lms-guia-completa-y-analisis-de-precios
 
 
-____________________________-
+____________________________
+
 Links
+
+
 https://elearningevolve.com/blog/install-canvas-lms/
 
 https://www.linode.com/docs/guides/install-canvas-lms-on-ubuntu-2204/#update-and-upgrade-your-ubuntu-2204-instance
