@@ -507,23 +507,23 @@ Recursos de [API de EduAppCenter](https://www.eduappcenter.com/docs/basics/post_
 
 Sitios las Integraciones de External Apps
 
-PRecursos para [Configurar Clave LTI](https://community.canvaslms.com/t5/Admin-Guide/How-do-I-configure-an-LTI-key-for-an-account/ta-p/140)
+Recursos para [Configurar Clave LTI](https://community.canvaslms.com/t5/Admin-Guide/How-do-I-configure-an-LTI-key-for-an-account/ta-p/140)
 |
-Recursos para [Configurar Clave LTI 2](https://community.canvaslms.com/t5/Admin-Guide/How-do-I-configure-an-external-app-for-an-account-using-an-LTI-2/ta-p/223)
+[Configurar Clave LTI 2](https://community.canvaslms.com/t5/Admin-Guide/How-do-I-configure-an-external-app-for-an-account-using-an-LTI-2/ta-p/223)
 |
-Recursos para [Configurar Client ID](https://community.canvaslms.com/t5/Admin-Guide/How-do-I-configure-an-external-app-for-an-account-using-a-client/ta-p/202)
+[Configurar Client ID](https://community.canvaslms.com/t5/Admin-Guide/How-do-I-configure-an-external-app-for-an-account-using-a-client/ta-p/202)
 |
-Recursos para [Configurar XML](https://community.canvaslms.com/t5/Admin-Guide/How-do-I-configure-an-external-app-for-an-account-using-XML/ta-p/221)
+[Configurar XML](https://community.canvaslms.com/t5/Admin-Guide/How-do-I-configure-an-external-app-for-an-account-using-XML/ta-p/221)
 |
-Recursos para [Configurar URL](https://community.canvaslms.com/t5/Admin-Guide/How-do-I-configure-an-external-app-for-an-account-using-a-URL/ta-p/186)
+[Configurar URL](https://community.canvaslms.com/t5/Admin-Guide/How-do-I-configure-an-external-app-for-an-account-using-a-URL/ta-p/186)
 |
-Recursos para [Colocaciones App Externas](https://community.canvaslms.com/t5/Admin-Guide/How-do-I-manage-external-app-placements-for-an-account/ta-p/417797)
+[Colocaciones App Externas](https://community.canvaslms.com/t5/Admin-Guide/How-do-I-manage-external-app-placements-for-an-account/ta-p/417797)
 |
-Recursos para [Colocaciones App Externas manuales](https://community.canvaslms.com/t5/Admin-Guide/How-do-I-configure-a-manual-entry-external-app-for-an-account/ta-p/219)
+[Colocaciones App Externas manuales](https://community.canvaslms.com/t5/Admin-Guide/How-do-I-configure-a-manual-entry-external-app-for-an-account/ta-p/219)
 |
-Recursos para [App Externas a la barra de herramientas del Editor de contenido enriquecido](https://community.canvaslms.com/t5/Admin-Guide/How-do-I-add-an-external-tool-to-the-Rich-Content-Editor-toolbar/ta-p/398262)
+[App Externas a la barra de herramientas del Editor de contenido enriquecido](https://community.canvaslms.com/t5/Admin-Guide/How-do-I-add-an-external-tool-to-the-Rich-Content-Editor-toolbar/ta-p/398262)
 |
-Recursos para [Habilitar el informe de asistencia en línea de New Analytics](https://community.canvaslms.com/t5/Admin-Guide/How-do-I-enable-the-New-Analytics-Online-Attendance-report-in-an/ta-p/478614)
+[Habilitar el informe de asistencia en línea de New Analytics](https://community.canvaslms.com/t5/Admin-Guide/How-do-I-enable-the-New-Analytics-Online-Attendance-report-in-an/ta-p/478614)
 
 
 ## Revisar integraciones
