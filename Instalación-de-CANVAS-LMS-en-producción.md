@@ -437,7 +437,7 @@ sudo systemctl restart apache2
 
 En /etc/apache2/mods-available/passenger.conf adecuar las siguientes lineas
 
-```python
+```ruby
 
 PassengerDefaultUser canvas
 PassengerStartTimeout 180
@@ -449,11 +449,10 @@ PassengerPreloadBundler On
 -------------------
 -------------------
 ## Revisar Passenger
+Revisar funcionamiento de Passenger
 
-En /etc/apache2/sites-available/canvas.conf adecuar las siguientes lineas
 
-
-```python
+```ruby
 
 sudo /usr/bin/passenger-config validate-install
 sudo /usr/sbin/passenger-memory-stats
@@ -505,7 +504,7 @@ sudo apachectl -M | sort
 En /etc/apache2/sites-available/canvas.conf adecuar las siguientes lineas
 
 
-```python
+```ruby
 
 ProxyPass /api/session http://localhost:3001/api/session
 ProxyPassReverse /api/session http://localhost:3001/api/session
