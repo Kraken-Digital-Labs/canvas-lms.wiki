@@ -525,6 +525,100 @@ Recursos para [Configurar Clave LTI](https://community.canvaslms.com/t5/Admin-Gu
 |
 [Habilitar el informe de asistencia en línea de New Analytics](https://community.canvaslms.com/t5/Admin-Guide/How-do-I-enable-the-New-Analytics-Online-Attendance-report-in-an/ta-p/478614)
 
+------------------
+-------------------
+
+## Apps EduAppCenter
+
+Sitios de External Apps
+
+Office 365 [URL](https://www.eduappcenter.com/apps/639?filter_text=microsoft)
+|
+[XML](https://office365-iad-prod.instructure.com/config.xml)
+|
+[Key](https://office365-iad-prod.instructure.com/)
+
+Microsoft One Note [URL](https://www.eduappcenter.com/apps/356?filter_text=microsoft)
+|
+[XML](https://www.onenote.com/lti/xmlconfiguration)
+|
+[Conf](https://www.onenote.com/lti)
+|
+[Video](https://www.youtube.com/watch?v=zx1zzxgy9fI)
+
+Microsoft One Note [URL](https://www.eduappcenter.com/apps/356?filter_text=microsoft)
+|
+[XML](https://www.onenote.com/lti/xmlconfiguration)
+|
+[Conf](https://www.onenote.com/lti)
+|
+[Video](https://www.youtube.com/watch?v=zx1zzxgy9fI)
+
+
+Youtube [URL](https://www.eduappcenter.com/apps/163?filter_text=Google)
+|
+[XML](https://www.edu-apps.org/lti_public_resources/config.xml?id=youtube&channel_name=MICANAL)
+
+LTI Maps [URL](https://www.eduappcenter.com/apps/123?filter_text=Google)
+|
+[XML](https://bltools.creighton.edu/lti/ltimaps/config.xml)
+
+Labsland [URL](https://www.eduappcenter.com/apps/1018?filter_text=labs)
+|
+[XML](https://labsland.com/lti/canvas.xml)
+
+Discovery [URL](https://www.eduappcenter.com/apps/218?filter_text=edu)
+|
+[XML](https://www.eduappcenter.com/configurations/guh9gwb1wdpsa6me.xml)
+
+Kaltura [URL](https://www.eduappcenter.com/apps/278?filter_text=video)
+|
+[XML](https://canvas-config.kaf.kaltura.com/canvas/config/createxml?format=xml&menuItemLabel=Media+Gallery)
+
+Studio Web [URL](https://www.eduappcenter.com/apps/253?filter_text=prog)
+|
+[XML](https://www.eduappcenter.com/configurations/atbrzhbfcfpo81db.xml)
+
+MyEducator [URL](https://www.eduappcenter.com/apps/1199?filter_text=apps)
+|
+[XML](https://app.myeducator.com/links/canvas_connect.xml_config)
+
+Atomic Search [URL](https://www.eduappcenter.com/apps/806?filter_text=search)
+|
+[XML](https://www.atomicjolt.com/atomic-jolt-apps)
+
+Vimeo [URL](https://www.eduappcenter.com/apps/164?filter_text=video)
+|
+[XML](https://www.eduappcenter.com/configurations/7ebpoyrycqwqivxe.xml)
+
+Dropbox [URL](https://www.eduappcenter.com/apps/6084?filter_text=storage)
+|
+[XML](https://www.eduappcenter.com/configurations/zp950kaep9yn860x.xml)
+
+Codelab [URL](https://www.eduappcenter.com/apps/1203?filter_text=python)
+|
+[XML](https://codelab.turingscraft.com/codelab/jsp/LTI/config.xml)
+
+Code Hl [URL](https://www.eduappcenter.com/apps/6199?filter_text=python)
+|
+[XML](https://code-highlight.wyelearning.com/config.xml)
+
+Interactive Video [URL](https://www.eduappcenter.com/apps/682?filter_text=microsoft)
+|
+[XML](https://www.eduappcenter.com/configurations/wy0ykzumj386wunw.xml)
+|
+[Conf](https://feedbackfruits.com/integrations/canvas)
+
+Kami [URL](https://www.eduappcenter.com/apps/1186?filter_text=microsoft)
+|
+[XML](https://api.kamihq.com/lti/config.xml)
+|
+[Conf](https://web.kamihq.com/web/viewer.html?redirect=customer_panel)
+
+
+------------------
+------------------
+
 
 ## Revisar integraciones
 
