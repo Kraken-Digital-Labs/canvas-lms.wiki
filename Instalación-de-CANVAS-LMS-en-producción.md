@@ -736,6 +736,37 @@ production:
     - redis://localhost
 
 ```
+
+-------------------
+-------------------
+## Configuración de seguridad
+
+Debes insertar adecuar el archivo de seguridad y las llaves de encripción
+
+```ruby
+cp config/security.yml.example config/security.yml
+```
+Debes insertar cadenas aleatorias de al menos 20 caracteres en este archivo
+En /var/canvas/config/security.yml
+
+```ruby
+production: &default
+  # replace this with a random string of at least 20 characters
+  encryption_key: facdd3a131ddd8988b14f6e4e01039c93cfa0160
+  lti_iss: 'https://lms.paisdelconocimiento.org'
+
+development:
+  <<: *default
+  encryption_key: facdd3a131ddd8988b14f6e4e01039c93cfa0160
+  previous_encryption_keys:
+    - 0610afc39c93010e4e6f41b8898ddd131a3ddcaf
+
+test:
+  <<: *default
+  encryption_key: facdd3a131ddd8988b14f6e4e01039c93cfa0160
+```
+
+
 -------------------
 -------------------
 ## Arrancar Canvas LMS al inicio
