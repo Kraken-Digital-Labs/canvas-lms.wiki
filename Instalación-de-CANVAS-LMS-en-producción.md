@@ -685,6 +685,59 @@ production:
 
 -------------------
 -------------------
+## Configuración de REDIS Cache para Canvas LMS
+
+Configuración adicional de REDIS configurar la cache store
+
+```ruby
+
+cd /var/canvas/
+sudo cp config/cache_store.yml.example config/cache_store.yml
+sudo nano config/cache_store.yml
+sudo chown canvasuser config/cache_store.yml
+sudo chmod 400 config/cache_store.yml
+
+```
+En /var/canvas/config/cache_store.yml adicionar el siguiente código
+
+```yaml
+
+test:
+  cache_store: redis_cache_store
+development:
+  cache_store: redis_cache_store
+production:
+  cache_store: redis_cache_store
+
+```
+
+-------------------
+-------------------
+## Configuración REDIS en Canva LMS
+
+Configuración adicional de REDIS configurar la cache store
+
+```ruby
+
+cd /var/canvas/
+sudo cp config/redis.yml.example config/redis.yml
+sudo nano config/redis.yml
+sudo chown canvasuser config/redis.yml
+sudo chmod 400 config/redis.yml
+
+```
+
+En /var/canvas/config/redis.yml adicionar el siguinte codigo
+
+```yaml
+
+production:
+  url:
+    - redis://localhost
+
+```
+-------------------
+-------------------
 ## Arrancar Canvas LMS al inicio
 
 Configuración para arranque al inicio de Canvas LMS
@@ -765,59 +818,7 @@ config.action_dispatch.x_sendfile_header = 'X-Sendfile'
 
 ```
 
--------------------
--------------------
-## Configuración de REDIS Cache para Canvas LMS
 
-Configuración adicional de REDIS configurar la cache store
-
-```ruby
-
-cd /var/canvas/
-sudo cp config/cache_store.yml.example config/cache_store.yml
-sudo nano config/cache_store.yml
-sudo chown canvasuser config/cache_store.yml
-sudo chmod 400 config/cache_store.yml
-
-```
-En /var/canvas/config/cache_store.yml adicionar el siguiente código
-
-```yaml
-
-test:
-  cache_store: redis_cache_store
-development:
-  cache_store: redis_cache_store
-production:
-  cache_store: redis_cache_store
-
-```
-
--------------------
--------------------
-## Configuración REDIS en Canva LMS
-
-Configuración adicional de REDIS configurar la cache store
-
-```ruby
-
-cd /var/canvas/
-sudo cp config/redis.yml.example config/redis.yml
-sudo nano config/redis.yml
-sudo chown canvasuser config/redis.yml
-sudo chmod 400 config/redis.yml
-
-```
-
-En /var/canvas/config/redis.yml adicionar el siguinte codigo
-
-```yaml
-
-production:
-  url:
-    - redis://localhost
-
-```
 
 -------------------
 -------------------
@@ -839,16 +840,20 @@ sudo ufw reload
 ```
 -------------------
 -------------------
-## Configuraciones de seguridad:
+## Configuraciones de propiedad y seguridad:
 
 correr en la consola
 
 ```ruby
 
+sudo adduser --disabled-password --gecos canvas canvasuser
 cd /var/canvas
 current_user=$(whoami)
 sudo chown -R "$current_user":"$current_user" .
 sudo find config/ -type f -exec chmod 400 {} +
+sudo chown "$current_user" config/*.yml
+sudo chmod 400 config/*.yml
+ls -l
 
 ```
 
