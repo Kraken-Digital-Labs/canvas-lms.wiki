@@ -563,7 +563,7 @@ sudo /etc/init.d/apache2 restart && sudo /etc/init.d/canvas_init restart
 
 ```
 [[ #lasintegraciones ]]
-[[--------------------------------------]]
+[[°º¤ø,¸¸,ø¤º°`°º¤ø,¸]]
 -------------------
 -------------------
 ## APIs & integraciones
