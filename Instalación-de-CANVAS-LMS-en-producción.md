@@ -109,6 +109,21 @@ sudo apt-get update
 sudo apt-get install redis-server
 
 ```
+-------------------
+-------------------
+## Instalación de Apache2
+
+Instalación de Apache2 para la instalación Canvas LMS
+
+```ruby
+
+sudo add-apt-repository ppa:ondrej/apache2
+sudo apt-get update
+sudo apt-get install apache2
+
+```
+-------------------
+-------------------
 [[ #loslenguajes ]]
 [[▬▬ι═══════ﺤ    -═══════ι▬▬]]
 -------------------
@@ -261,6 +276,7 @@ Comandos necesarios para instalar y correr Passenger
 
 ```ruby
 
+sudo apt-key adv --keyserver hkp://keyserver.ubuntu.com:80 --recv-keys 561F9B9CAC40B2F7
 curl https://oss-binaries.phusionpassenger.com/auto-software-signing-gpg-key.txt | gpg --dearmor | sudo tee /etc/apt/trusted.gpg.d/phusion.gpg >/dev/null
 sudo sh -c 'echo deb https://oss-binaries.phusionpassenger.com/apt/passenger jammy main > /etc/apt/sources.list.d/passenger.list'
 sudo apt-get update
@@ -271,7 +287,7 @@ sudo apt-get update
 -------------------
 ## Configuración adicional de Apache2 y sus módulos adicionales
 
-En /etc/apache2/mods-available/passenger.conf adecuar las siguientes lineas
+Comandos para instalar Passenger y Xsend File
 
 
 ```ruby
@@ -280,6 +296,14 @@ sudo apt install -y libapache2-mod-passenger libapache2-mod-xsendfile
 sudo a2enmod proxy_http rewrite passenger ssl
 sudo apache2ctl restart
 sudo systemctl restart apache2
+
+```
+Si tiene problemas para iniciar la aplicación debido a problemas de permisos, es posible que deba agregar esta línea a su pasajero.conf, archivo de configuración del sitio o httpd.conf (donde canvasuser es el usuario con el que se ejecuta Canvas, _www-data_ en Debian/ Sistemas Ubuntu por ejemplo):
+
+
+```ruby
+
+    PassengerDefaultUser canvasuser
 
 ```
 
@@ -1178,6 +1202,10 @@ https://www.phusionpassenger.com/docs/tutorials/deploy_to_production/deploying_y
 https://vno.gooseott.com/signup?lang=es
 
 https://github.com/kaltura/platform-install-packages/blob/Rigel-18.20.0/doc/install-kaltura-focal.md
+
+https://www.phusionpassenger.com/documentation/Users%20guide%20Apache.html
+
+https://www.phusionpassenger.com/docs/tutorials/deploy_to_production/installations/oss/ownserver/ruby/apache/
 
 [[ #XYZ ]]
 [[▬▬ι═══════ﺤ    -═══════ι▬▬]]
