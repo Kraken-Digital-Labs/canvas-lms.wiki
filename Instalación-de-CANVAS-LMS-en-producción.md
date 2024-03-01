@@ -96,6 +96,19 @@ sudo -u postgres createdb canvas_production --owner=canvas
 
 ```
 
+-------------------
+-------------------
+##  Instalación del servidor Cache Redis
+
+ Configurar el sistema con las siguientes Aplicaciones y lenguajes:
+
+```ruby
+
+sudo add-apt-repository ppa:chris-lea/redis-server
+sudo apt-get update
+sudo apt-get install redis-server
+
+```
 [[ #loslenguajes ]]
 [[▬▬ι═══════ﺤ    -═══════ι▬▬]]
 -------------------
@@ -618,9 +631,20 @@ config.action_dispatch.x_sendfile_header = 'X-Sendfile'
 
 -------------------
 -------------------
-## Configuración adicional de REDIS configurar la cache store:
+## Configuración de REDIS Cache para Canvas LMS
 
-En /var/canvas/config/cache_store.yml adicionar el siguinte codigo
+Configuración adicional de REDIS configurar la cache store
+
+```ruby
+
+cd /var/canvas/
+sudo cp config/cache_store.yml.example config/cache_store.yml
+sudo nano config/cache_store.yml
+sudo chown canvasuser config/cache_store.yml
+sudo chmod 400 config/cache_store.yml
+
+```
+En /var/canvas/config/cache_store.yml adicionar el siguiente código
 
 ```yaml
 
@@ -635,7 +659,19 @@ production:
 
 -------------------
 -------------------
-## Configuración adicional de REDIS configurar la cache store:
+## Configuración REDIS en Canva LMS
+
+Configuración adicional de REDIS configurar la cache store
+
+```ruby
+
+cd /var/canvas/
+sudo cp config/redis.yml.example config/redis.yml
+sudo nano config/redis.yml
+sudo chown canvasuser config/redis.yml
+sudo chmod 400 config/redis.yml
+
+```
 
 En /var/canvas/config/redis.yml adicionar el siguinte codigo
 
