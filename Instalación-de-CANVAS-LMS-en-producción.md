@@ -563,7 +563,7 @@ sudo /etc/init.d/apache2 restart && sudo /etc/init.d/canvas_init restart
 
 ```
 [[ #lasintegraciones ]]
-[[°º¤ø,¸¸,ø¤º°`°º¤ø,¸]]
+[[▬▬ι═══════ﺤ    -═══════ι▬▬]]
 -------------------
 -------------------
 ## APIs & integraciones
@@ -661,7 +661,7 @@ Kaltura
 [XML](https://canvas-config.kaf.kaltura.com/canvas/config/createxml?format=xml&menuItemLabel=Media+Gallery)
 |
 [CONF](https://knowledge.kaltura.com/help/kaltura-video-app-for-canvas-deployment-guide-lti-13)
-1
+|
 
 
 Studio Web 
