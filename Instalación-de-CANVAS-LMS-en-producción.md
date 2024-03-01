@@ -349,6 +349,22 @@ nvm ls-remote
 Instalación de Canvas
 -----------------------------------------
 
+
+
+
+## Repositorio de Canvas LMS desde Github
+
+Una vez que tenga una copia de Git instalada en su sistema, obtener la fuente más reciente para Canvas es tan simple como consultar el código del repositorio, así:
+
+```ruby
+
+cd /var
+git clone https://github.com/instructure/canvas-lms.git canvas
+cd canvas
+git checkout prod
+
+```
+
 ## Instalar dependencias de NodeJS
 
 Canvas requiere una serie de dependencias de NodeJS para construir y ejecutar. Las instalaremos con yarn
