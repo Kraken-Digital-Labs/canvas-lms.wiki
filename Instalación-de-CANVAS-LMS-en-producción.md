@@ -479,12 +479,28 @@ sudo find config/ -type f -exec chmod 400 {} +
 
 ```
 
+## Reiniciar para tomar cambios
+
+Reiniciar con el siguiente comando para reiniciar Canvas LMS y tomar todos los cambios
+
+```ruby
+
+sudo /etc/init.d/apache2 restart && sudo /etc/init.d/canvas_init restart
+
+```
+
 
 ## Revisar integraciones
 
 Sitios para integraciones en Canvas LMS e ingresar Tokens, Códigos, URLS o las application Access Key y las Secret Key
 
-Box - [Box](https://developers.box.com/view-api/)
+
+[[Configuraciones de Kaltura de Instructure]]. Kaltura v3 Custom [Descarga](https://s3.amazonaws.com/instructure-kaltura/kalturaCE_v3.0.0-instructure.tar.gz).
+
+Linkedin [Integración LinkedIn](https://www.linkedin.com/secure/developer) 
+`http://<your-canvas-domain>/plugins/linked_in`
+
+Box - [Integración Box](https://developers.box.com/view-api/)
 [API Base URL ](https://view-api.box.com/1)
 `http://<your-canvas-domain>/plugins/canvadocs`
 
