@@ -482,14 +482,17 @@ sudo find config/ -type f -exec chmod 400 {} +
 
 ## Revisar integraciones
 
+Tinychat - [Tinychat](http://tinychat.com/developer/dashboard/)
+
 Twitter - [Twitter](http://dev.twitter.com/apps/new)
+
 Unsplash - [Unsplash](https://unsplash.com/developers)
 
 ```ruby
 
+`http://<your-canvas-domain>/plugins/tinychat`
 `http://<your-canvas-domain>/oauth_success?service=twitter`
 `http://<your-canvas-domain>/plugins/twitter`
-
 `http://<your-canvas-domain>/plugins/unsplash`
 
 ```
