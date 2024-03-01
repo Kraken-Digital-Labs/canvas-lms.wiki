@@ -24,7 +24,7 @@ sudo apt-get upgrade
 
 ```ruby
 
-sudo apt install build-essential software-properties-common git git-core curl wget make g++ dirmngr gnupg apt-transport-https ca-certificates certbot python3-certbot-apache screen gnupg2 openssl dnsmasq 
+sudo apt install build-essential software-properties-common git git-core curl wget make g++ dirmngr gnupg apt-transport-https ca-certificates certbot python3-certbot-apache screen gnupg2 openssl dnsmasq xmlsec1 libyaml
 
 ```
 
@@ -174,13 +174,17 @@ Instación de bundler -v 2.4.19 para Canvas LMS
 
 ```ruby
 
-sudo gem install bundler -v 2.4.19
-sudo gem update --system
 cd /var/canvas
+sudo gem install bundler -v 2.4.19
 bundle config set --local path vendor/bundle
-bundle install --without sqlite mysql
+bundle install
 #En caso de problema de dependecias correr
+sudo gem install bundler --version 2.4.19
+bundle config set --local path vendor/bundle
 sudo gem install bundler
+sudo gem update --system
+bundle install --without sqlite mysql
+
 
 ```
 
@@ -393,6 +397,7 @@ Canvas requiere una serie de dependencias de NodeJS para construir y ejecutar. L
 
 ```ruby
 
+sudo npm -g install yarn
 yarn install --verbose
 
 ```
