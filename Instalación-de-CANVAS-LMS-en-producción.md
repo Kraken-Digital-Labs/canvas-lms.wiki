@@ -1,63 +1,5 @@
-# Contexto
-
-## Contexto
-
-- contexto
-
--- contexto
-
---- contexto
-
-* Contexto
-
-** Contexto
-
-*** Contexto
-
-contexto
-
-    usuario@servidor:~$ sudo mkdir -p /var/canvas
-
-```
-Código
-```
-tipo yaml ruby python bash javascript json
-```bash
-parama:
-  option: value
-parama:
-  option: value
-parama:
-  option: value
-```
-
-[URL ALT](https://localhost) |
-
-----------------
-
-
-_________________
-## texto
-
-texto
-
-```ruby
-
-codigo
-
-```
-_________________
-
-XXXXXX
-******************
-
-
-XXXX
-
-
-
-******************
-
+[[ #laactualizacion ]]
+[[▬▬ι═══════ﺤ    -═══════ι▬▬]]
 -------------------
 -------------------
 ##  Configurar el sistema
@@ -71,6 +13,9 @@ sudo apt-get upgrade
 
 ```
 
+
+[[ #elsistema ]]
+[[▬▬ι═══════ﺤ    -═══════ι▬▬]]
 -------------------
 -------------------
 ##  Configurar el sistema
@@ -83,6 +28,8 @@ sudo apt install build-essential software-properties-common git git-core curl wg
 
 ```
 
+[[ #lasservidores ]]
+[[▬▬ι═══════ﺤ    -═══════ι▬▬]]
 -------------------
 -------------------
 ## Instalar Webmin
@@ -149,7 +96,8 @@ sudo -u postgres createdb canvas_production --owner=canvas
 
 ```
 
-
+[[ #loslenguajes ]]
+[[▬▬ι═══════ﺤ    -═══════ι▬▬]]
 -------------------
 -------------------
 ## Configurar Node.js utilizando NVM
@@ -261,6 +209,8 @@ sudo apt install -y yarn=1.19.1-1
 sudo npm -g install yarn
 ```
 
+[[ #elapache ]]
+[[▬▬ι═══════ﺤ    -═══════ι▬▬]]
 -------------------
 -------------------
 ## Instalación de SSL en Apache
@@ -950,3 +900,68 @@ https://www.phusionpassenger.com/docs/tutorials/deploy_to_production/deploying_y
 https://vno.gooseott.com/signup?lang=es
 
 https://github.com/kaltura/platform-install-packages/blob/Rigel-18.20.0/doc/install-kaltura-focal.md
+
+[[ #XYZ ]]
+[[▬▬ι═══════ﺤ    -═══════ι▬▬]]
+-------------------
+-------------------
+# Contexto
+
+## Contexto
+
+- contexto
+
+-- contexto
+
+--- contexto
+
+* Contexto
+
+** Contexto
+
+*** Contexto
+
+contexto
+
+    usuario@servidor:~$ sudo mkdir -p /var/canvas
+
+```
+Código
+```
+tipo yaml ruby python bash javascript json
+```bash
+parama:
+  option: value
+parama:
+  option: value
+parama:
+  option: value
+```
+
+[URL ALT](https://localhost) |
+
+----------------
+
+
+_________________
+## texto
+
+texto
+
+```ruby
+
+codigo
+
+```
+_________________
+
+XXXXXX
+
+******************
+
+XXXX
+
+******************
+
+-------------------
+-------------------
