@@ -185,7 +185,6 @@ sudo gem install bundler
 sudo gem update --system
 bundle install --without sqlite mysql
 
-
 ```
 
 -------------------
@@ -402,6 +401,42 @@ yarn install --verbose
 
 ```
 
+-------------------
+-------------------
+## Configuración predeterminada del Canvas LMS
+
+Antes de configurar todas las tablas en su base de datos, nuestro código Rails depende de unos pocos archivos de configuración, que se incluyen con buenos ejemplos de configuración.
+
+
+```ruby
+
+for config in amazon_s3 database \
+      delayed_jobs domain file_store outgoing_mail security external_migration; \
+      do cp config/$config.yml.example config/$config.yml; done
+
+```
+
+-------------------
+-------------------
+## Configuración de ajustes dinámicos
+
+Establezca la configuración dinámica correctamente para que las integraciones de herramientas externas LTI funcionen correctamente.
+
+```ruby
+
+cd /var/canvas/
+cp config/dynamic_settings.yml.example config/dynamic_settings.yml
+
+```
+
+Asegúrese de reemplazar desarrollo con producción en la parte superior del archivo ingresando en el archivo dynamic_settings.yml
+
+```ruby
+
+production:
+# tree 
+
+```
 -------------------
 -------------------
 ## Arrancar Canvas LMS al inicio
