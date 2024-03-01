@@ -506,8 +506,6 @@ Recursos de [API de EduAppCenter](https://www.eduappcenter.com/docs/basics/post_
 https://community.canvaslms.com/t5/Admin-Guide/tkb-p/admin
 https://community.canvaslms.com/t5/Canvas-Resource-Documents/Canvas-Account-Comparison/ta-p/387052
 
-https://bit4learn.com/es/lms/canvas-lms/
-https://www.webhostingzone.org/es/blog/revolucionar-la-educacion-con-canvas-lms-guia-completa-y-analisis-de-precios
 
 ## Apps & integraciones
 
@@ -715,3 +713,37 @@ curl http://<your-canvas-domain>/plugins/
 <allow-access-from domain="yourdomain"/>
 </cross-domain-policy>
 ```
+
+---------------------------
+STUFF
+_---------------------------
+
+https://bit4learn.com/es/crear-y-vender-cursos-online/
+https://bit4learn.com/es/lms/canvas-lms/
+https://www.webhostingzone.org/es/blog/revolucionar-la-educacion-con-canvas-lms-guia-completa-y-analisis-de-precios
+
+
+____________________________-
+Links
+https://www.postgresqltutorial.com/postgresql-getting-started/install-postgresql-linux/
+https://superuser.com/questions/885330/how-can-i-upgrade-the-ruby-version-on-passenger
+https://www.postgresql.org/docs/current/auth-pg-hba-conf.html
+https://www.phusionpassenger.com/documentation/Users%20guide%20Apache.html#PassengerRuby
+https://www.phusionpassenger.com/docs/advanced_guides/install_and_upgrade/apache/install/oss/jammy.html
+https://www.phusionpassenger.com/docs/advanced_guides/developing_with_passenger/ruby/dev_ssl/apache/
+https://www.phusionpassenger.com/docs/advanced_guides/developing_with_passenger/ruby/rails_integration.html
+https://www.phusionpassenger.com/library/deploy/standalone/reverse_proxy.html
+https://installati.one/install-libapache2-mod-passenger-ubuntu-22-04/
+https://help.dreamhost.com/hc/es/articles/217955787-Servidor-Proxy
+https://github.com/nvm-sh/nvm?tab=readme-ov-file#installing-and-updating
+https://help.dreamhost.com/hc/es/articles/360029083351-Instalar-una-versi%C3%B3n-personalizada-de-NVM-y-Node-js
+https://help.dreamhost.com/hc/es/articles/217185247-Administrador-de-versiones-de-Ruby-Ruby-Version-Manager-RVM
+https://rollbar.com/blog/ruby-bundle-install-errors/#
+https://rollbar.com/esap/FirstProject/settings/notifications/github/
+https://wwwhatsnew.com/2023/06/01/inteligencia-artificial-para-desarrolladores-recursos-que-ayudan-a-programar/
+https://www.codica.com/blog/top-ruby-gems-we-cant-live-without/
+https://classic.yarnpkg.com/lang/en/docs/installing-dependencies/
+https://classic.yarnpkg.com/en/docs/cli/install
+https://www.phusionpassenger.com/docs/tutorials/deploy_to_production/deploying_your_app/oss/ownserver/ruby/apache/
+https://vno.gooseott.com/signup?lang=es
+https://github.com/kaltura/platform-install-packages/blob/Rigel-18.20.0/doc/install-kaltura-focal.md
