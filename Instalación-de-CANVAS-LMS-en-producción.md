@@ -111,9 +111,10 @@ sudo systemctl enable postgresql
 
 ```
 
-## Configuración de Base de datos en PostgreSQL
+## Configuración de usuario del sistema en PostgreSQL
 
-Configuración y adeuación de usuario en PostgreSQL
+Configuración y adecuación de usuario en PostgreSQL, 
+después de instalar Postgres, deberá configurar el nombre de usuario de su sistema como superusuario de Postgres.
 
 ```ruby
 
@@ -121,6 +122,20 @@ sudo -u postgres createuser $USER
 sudo -u postgres psql -c "alter user $USER with superuser" postgres
 
 ```
+
+
+## Configuración de usuario y Base de datos en PostgreSQL
+
+Codigo para instalar NVM correctamente para Canvas LMS
+
+```ruby
+
+sudo -u postgres createuser canvas --no-createdb \
+       --no-superuser --no-createrole --pwprompt
+sudo -u postgres createdb canvas_production --owner=canvas
+
+```
+
 
 
 ## Configurar Node.js utilizando NVM
@@ -749,6 +764,8 @@ https://www.linode.com/docs/guides/install-canvas-lms-on-ubuntu-2204/#update-and
 https://www.linode.com/docs/guides/install-canvas-lms-on-ubuntu-2004/
 
 https://www.postgresqltutorial.com/postgresql-getting-started/install-postgresql-linux/
+
+http://www.postgresql.org/docs/current/static/auth-pg-hba-conf.html
 
 https://superuser.com/questions/885330/how-can-i-upgrade-the-ruby-version-on-passenger
 
