@@ -30,6 +30,9 @@ parama:
 parama:
   option: value
 ```
+
+[URL ALT](https://localhost) |
+
 ----------------
 
 
@@ -807,7 +810,7 @@ curl http://<your-canvas-domain>/plugins/
 [Vender Cursos](https://bit4learn.com/es/crear-y-vender-cursos-online/) |
 [Qué es Canvas](https://bit4learn.com/es/lms/canvas-lms/) |
 [Guia de Canvas](https://www.webhostingzone.org/es/blog/revolucionar-la-educacion-con-canvas-lms-guia-completa-y-analisis-de-precios) |
-[]() |
+
 
 ## Bibliografia
 
