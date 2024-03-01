@@ -312,6 +312,31 @@ sudo /usr/sbin/passenger-memory-stats
 
 ```
 
+-------------------
+-------------------
+## Configuración de XSendFile
+
+En `config/environments/production.rb` encontrará la línea `config.action_dispatch.x_sendfile_header` necesaria, pero comentada. Le recomendamos que cree un archivo `/var/canvas/config/environments/production-local.rb` y agregue la línea sin comentar a ese archivo, para evitar futuros conflictos de fusión.
+
+
+```python
+
+# Specifies the header that your web server uses for directly sending files
+# If you have mod_xsendfile enabled in apache:
+config.action_dispatch.x_sendfile_header = 'X-Sendfile'
+# For nginx:
+# config.action_dispatch.x_sendfile_header = 'X-Accel-Redirect'
+
+```
+
+En su host virtual de lienzo en /etc/apache2/sites-available/canvas.conf, agregue las dos directivas siguientes
+
+```python
+
+XSendFile On
+XSendFilePath /var/canvas
+
+```
 
 -------------------
 -------------------
