@@ -28,7 +28,7 @@ sudo apt install build-essential software-properties-common git git-core curl wg
 
 ```
 
-[[ #lasservidores ]]
+[[ #losservidores ]]
 [[▬▬ι═══════ﺤ    -═══════ι▬▬]]
 -------------------
 -------------------
@@ -127,6 +127,8 @@ Codigo para instalar Node.js v16.16.0 correctamente para Canvas LMS
 nvm install v16.16.0
 nvm use v16.16.0
 nvm alias default v16.16.0
+#En caso de problemas correr:
+npm install -g npm@latest
 
 ```
 
@@ -363,6 +365,23 @@ ls
 cp -av . /var/canvas
 cd /var/canvas
 ls
+
+```
+
+
+-------------------
+-------------------
+## Versión de Desarrollo de Ruby
+
+Si se llega a necesitar algo adicional de Ruby correr este script
+
+```ruby
+
+sudo add-apt-repository ppa:instructure/ruby
+sudo apt-get install ruby3.1-dev zlib1g-dev libxml2-dev \
+                       libsqlite3-dev postgresql libpq-dev \
+                       libxmlsec1-dev libyaml-dev libidn11-dev curl make g++
+sudo apt-get update
 
 ```
 
