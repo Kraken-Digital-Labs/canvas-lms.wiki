@@ -441,7 +441,7 @@ production:
 -------------------
 ## Configuración de base de datos
 
-Configuración para arranque al inicio de Canvas LMS
+Ahora necesitamos configurar la configuración de su base de datos para que apunte a su servidor Postgres y sus bases de datos de producción de Canvas LMS
 
 ```ruby
 
