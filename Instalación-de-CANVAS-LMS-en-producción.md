@@ -118,7 +118,7 @@ sudo -u postgres psql -c "alter user $USER with superuser" postgres
 -------------------
 ## Configuración de usuario y Base de datos en PostgreSQL
 
-Codigo para instalar NVM correctamente para Canvas LMS
+Adecuación usuario y Base de datos
 
 ```ruby
 
