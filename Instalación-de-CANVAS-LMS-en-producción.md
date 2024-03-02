@@ -70,10 +70,10 @@ Instalación del sistema Webmin para el monitoreo del servidor
 
 ```ruby
 
-sudo wget -qO- http://www.webmin.com/jcameron-key.asc | sudo apt-key add -
-sudo add-apt-repository "deb https://download.webmin.com/download/repository sarge contrib"
+curl -o setup-repos.sh https://raw.githubusercontent.com/webmin/webmin/master/setup-repos.sh
+sudo sh setup-repos.sh
 sudo apt update
-sudo apt install -y webmin
+apt-get install -y webmin --install-recommends
 sudo /usr/share/webmin/changepass.pl /etc/webmin/htusers <usuario>
 sudo systemctl restart webmin
 
