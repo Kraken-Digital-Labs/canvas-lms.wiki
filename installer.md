@@ -1,5 +1,7 @@
 1 ---------------
+
 #!/bin/bash
+
 bash
 #Dar permisos al usuario
 sudo usermod -aG sudo $USER
