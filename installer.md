@@ -20,6 +20,7 @@ wget https://raw.githubusercontent.com/Kraken-Digital-Labs/canvas-lms/master/can
 # si no se realiza este paso podrian no funcionar algunas funcionalidades
 echo "Reboot the system & then run canvas_install2.sh"
 sudo reboot
+
 2 ---------------
 bbash
 #Este paso crea un archivo swap para aumentar el rendimiento de la maquina
@@ -33,6 +34,7 @@ wget https://raw.githubusercontent.com/Kraken-Digital-Labs/canvas-lms/master/can
 echo "Reboot the system & then run canvas_install3.sh"
 #reiniciamos para que se puedan tomar los cambios
 sudo reboot
+
 3 ---------------
 bash
 #Este paso crea un archivo swap para aumentar el rendimiento de la maquina
@@ -45,6 +47,7 @@ curl -o- https://raw.githubusercontent.com/Kraken-Digital-Labs/canvas-lms/master
 curl -o- https://raw.githubusercontent.com/Kraken-Digital-Labs/canvas-lms/master/extras/dld.sh |bash
 #Este archivo descarga los pasos siguientes de la instalación
 wget https://raw.githubusercontent.com/Kraken-Digital-Labs/canvas-lms/master/canvas_install4.sh
+
 4 ---------------
 bash
 #Este paso configura la base de datos de postgres
@@ -62,6 +65,7 @@ https://raw.githubusercontent.com/Kraken-Digital-Labs/canvas-lms/master/extras/a
 #bajar el ultimo script para terminar
 wget https://raw.githubusercontent.com/Kraken-Digital-Labs/canvas-lms/master/canvas_install5.sh | bash
 sh canvas_install5.sh
+
 5 ---------------
 bash
 curl -o- https://raw.githubusercontent.com/Kraken-Digital-Labs/canvas-lms/master/extras/xtr.sh | bash
